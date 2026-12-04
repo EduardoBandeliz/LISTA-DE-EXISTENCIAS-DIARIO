@@ -1,13 +1,13 @@
 {
-  "source_pdf": "1796302853_109.pdf",
+  "source_pdf": "1796389249_109.pdf",
   "report_title": "Reporte de inventario actual LISTA M",
   "lista": "M",
-  "report_datetime": "2026-12-03T07:00:53",
+  "report_datetime": "2026-12-04T07:00:49",
   "total_productos": 295,
   "total_disponibles": 295,
   "total_agotados": 0,
-  "total_omitidos_cero": 80,
-  "total_omitidos_precio": 16,
+  "total_omitidos_cero": 76,
+  "total_omitidos_precio": 17,
   "productos": [
     {
       "id": 1,
@@ -1381,6 +1381,30 @@
       "id": 115,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
+      "codigo": "840080571539",
+      "nombre": "AMAZON ECHO SHOW 5 BLANCO",
+      "cantidad": "1+",
+      "existencia_minima": 1,
+      "disponible": true,
+      "precio_lista_m": 1689.0,
+      "precio_publico": 2199.0
+    },
+    {
+      "id": 116,
+      "categoria_pdf": "GADGETS",
+      "clave_categoria": "GA...",
+      "codigo": "840080505848",
+      "nombre": "AMAZON ECHO SHOW 5 NEGRO",
+      "cantidad": "1+",
+      "existencia_minima": 1,
+      "disponible": true,
+      "precio_lista_m": 1689.0,
+      "precio_publico": 2199.0
+    },
+    {
+      "id": 117,
+      "categoria_pdf": "GADGETS",
+      "clave_categoria": "GA...",
       "codigo": "840414612631",
       "nombre": "AMAZON FIRE TV STICK HD 8GB WI-FI 6",
       "cantidad": "100+",
@@ -1390,7 +1414,7 @@
       "precio_publico": 1199.0
     },
     {
-      "id": 116,
+      "id": 118,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "600603275821",
@@ -1402,7 +1426,7 @@
       "precio_publico": 249.0
     },
     {
-      "id": 117,
+      "id": 119,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "EN-PLA-BLANCOCREALITY",
@@ -1414,7 +1438,7 @@
       "precio_publico": 199.0
     },
     {
-      "id": 118,
+      "id": 120,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "EN-PLA-GRIS",
@@ -1426,7 +1450,7 @@
       "precio_publico": 199.0
     },
     {
-      "id": 119,
+      "id": 121,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "CR-PETG-N...",
@@ -1438,7 +1462,7 @@
       "precio_publico": 179.0
     },
     {
-      "id": 120,
+      "id": 122,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "GAMEPOWE...",
@@ -1450,7 +1474,7 @@
       "precio_publico": 699.0
     },
     {
-      "id": 121,
+      "id": 123,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "GAMEPOW...",
@@ -1462,7 +1486,7 @@
       "precio_publico": 699.0
     },
     {
-      "id": 122,
+      "id": 124,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "GAMEPOW...",
@@ -1474,7 +1498,7 @@
       "precio_publico": 699.0
     },
     {
-      "id": 123,
+      "id": 125,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "HIKING3G",
@@ -1486,7 +1510,7 @@
       "precio_publico": 799.0
     },
     {
-      "id": 124,
+      "id": 126,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "50036400077",
@@ -1498,7 +1522,7 @@
       "precio_publico": 1499.0
     },
     {
-      "id": 125,
+      "id": 127,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "50036400091",
@@ -1510,7 +1534,7 @@
       "precio_publico": 1499.0
     },
     {
-      "id": 126,
+      "id": 128,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "50036407380",
@@ -1522,7 +1546,7 @@
       "precio_publico": 3699.0
     },
     {
-      "id": 127,
+      "id": 129,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "50036407397",
@@ -1534,7 +1558,7 @@
       "precio_publico": 3699.0
     },
     {
-      "id": 128,
+      "id": 130,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "50036407410",
@@ -1546,19 +1570,19 @@
       "precio_publico": 3699.0
     },
     {
-      "id": 129,
+      "id": 131,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "50036399333",
       "nombre": "JBL GO 4 VERDE",
-      "cantidad": "100+",
-      "existencia_minima": 100,
+      "cantidad": "50+",
+      "existencia_minima": 50,
       "disponible": true,
       "precio_lista_m": 519.0,
       "precio_publico": 1099.0
     },
     {
-      "id": 130,
+      "id": 132,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "VRBOX",
@@ -1570,7 +1594,7 @@
       "precio_publico": 199.0
     },
     {
-      "id": 131,
+      "id": 133,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "6972895046033",
@@ -1582,7 +1606,7 @@
       "precio_publico": 279.0
     },
     {
-      "id": 132,
+      "id": 134,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "7500338470412",
@@ -1594,7 +1618,7 @@
       "precio_publico": 99.0
     },
     {
-      "id": 133,
+      "id": 135,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "6974368773033",
@@ -1606,7 +1630,7 @@
       "precio_publico": 140.0
     },
     {
-      "id": 134,
+      "id": 136,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "8806097349235",
@@ -1618,7 +1642,7 @@
       "precio_publico": 999.0
     },
     {
-      "id": 135,
+      "id": 137,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "7505666363108",
@@ -1630,7 +1654,7 @@
       "precio_publico": 249.0
     },
     {
-      "id": 136,
+      "id": 138,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "U8PROMAX...",
@@ -1642,7 +1666,7 @@
       "precio_publico": 799.0
     },
     {
-      "id": 137,
+      "id": 139,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "U8ULTRAPLATA",
@@ -1654,7 +1678,7 @@
       "precio_publico": 999.0
     },
     {
-      "id": 138,
+      "id": 140,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "7804679190382",
@@ -1666,7 +1690,7 @@
       "precio_publico": 2999.0
     },
     {
-      "id": 139,
+      "id": 141,
       "categoria_pdf": "GADGETS",
       "clave_categoria": "GA...",
       "codigo": "7804679190368",
@@ -1678,7 +1702,7 @@
       "precio_publico": 2999.0
     },
     {
-      "id": 140,
+      "id": 142,
       "categoria_pdf": "GOOGLE",
       "clave_categoria": "G...",
       "codigo": "840353926882",
@@ -1690,7 +1714,7 @@
       "precio_publico": 17628.0
     },
     {
-      "id": 141,
+      "id": 143,
       "categoria_pdf": "GOOGLE",
       "clave_categoria": "G...",
       "codigo": "840353955875",
@@ -1702,7 +1726,7 @@
       "precio_publico": 22499.0
     },
     {
-      "id": 142,
+      "id": 144,
       "categoria_pdf": "GOOGLE",
       "clave_categoria": "G...",
       "codigo": "840353957640",
@@ -1714,7 +1738,7 @@
       "precio_publico": 32999.0
     },
     {
-      "id": 143,
+      "id": 145,
       "categoria_pdf": "GOOGLE",
       "clave_categoria": "G...",
       "codigo": "810029933988",
@@ -1726,7 +1750,7 @@
       "precio_publico": 9020.0
     },
     {
-      "id": 144,
+      "id": 146,
       "categoria_pdf": "HONOR",
       "clave_categoria": "H...",
       "codigo": "6936520893904",
@@ -1738,7 +1762,7 @@
       "precio_publico": 12999.0
     },
     {
-      "id": 145,
+      "id": 147,
       "categoria_pdf": "HONOR",
       "clave_categoria": "H...",
       "codigo": "6936520893898",
@@ -1750,7 +1774,7 @@
       "precio_publico": 12999.0
     },
     {
-      "id": 146,
+      "id": 148,
       "categoria_pdf": "HONOR",
       "clave_categoria": "H...",
       "codigo": "6936520893881",
@@ -1762,7 +1786,7 @@
       "precio_publico": 12999.0
     },
     {
-      "id": 147,
+      "id": 149,
       "categoria_pdf": "HONOR",
       "clave_categoria": "H...",
       "codigo": "36971759903857",
@@ -1774,7 +1798,7 @@
       "precio_publico": 2999.0
     },
     {
-      "id": 148,
+      "id": 150,
       "categoria_pdf": "HONOR",
       "clave_categoria": "H...",
       "codigo": "6971759903840",
@@ -1786,7 +1810,7 @@
       "precio_publico": 2999.0
     },
     {
-      "id": 149,
+      "id": 151,
       "categoria_pdf": "HONOR",
       "clave_categoria": "H...",
       "codigo": "6936520877232",
@@ -1798,7 +1822,7 @@
       "precio_publico": 2999.0
     },
     {
-      "id": 150,
+      "id": 152,
       "categoria_pdf": "HONOR",
       "clave_categoria": "H...",
       "codigo": "6936520877225",
@@ -1810,7 +1834,7 @@
       "precio_publico": 2999.0
     },
     {
-      "id": 151,
+      "id": 153,
       "categoria_pdf": "HONOR",
       "clave_categoria": "H...",
       "codigo": "6936520877249",
@@ -1822,7 +1846,7 @@
       "precio_publico": 2999.0
     },
     {
-      "id": 152,
+      "id": 154,
       "categoria_pdf": "HONOR",
       "clave_categoria": "H...",
       "codigo": "6942785105270",
@@ -1834,7 +1858,7 @@
       "precio_publico": 5499.0
     },
     {
-      "id": 153,
+      "id": 155,
       "categoria_pdf": "HONOR",
       "clave_categoria": "H...",
       "codigo": "6942785105263",
@@ -1846,7 +1870,7 @@
       "precio_publico": 5499.0
     },
     {
-      "id": 154,
+      "id": 156,
       "categoria_pdf": "HONOR",
       "clave_categoria": "H...",
       "codigo": "6942785110441",
@@ -1858,7 +1882,7 @@
       "precio_publico": 6971.95
     },
     {
-      "id": 155,
+      "id": 157,
       "categoria_pdf": "HONOR",
       "clave_categoria": "H...",
       "codigo": "6942785110434",
@@ -1870,7 +1894,7 @@
       "precio_publico": 6971.95
     },
     {
-      "id": 156,
+      "id": 158,
       "categoria_pdf": "INFINIX",
       "clave_categoria": "INFINIX",
       "codigo": "4894947092688",
@@ -1882,7 +1906,7 @@
       "precio_publico": 6390.0
     },
     {
-      "id": 157,
+      "id": 159,
       "categoria_pdf": "INFINIX",
       "clave_categoria": "INFINIX",
       "codigo": "4894947134869",
@@ -1894,7 +1918,7 @@
       "precio_publico": 7999.0
     },
     {
-      "id": 158,
+      "id": 160,
       "categoria_pdf": "INFINIX",
       "clave_categoria": "INFINIX",
       "codigo": "4894947134883",
@@ -1906,7 +1930,7 @@
       "precio_publico": 7999.0
     },
     {
-      "id": 159,
+      "id": 161,
       "categoria_pdf": "INFINIX",
       "clave_categoria": "INFINIX",
       "codigo": "4894947134876",
@@ -1918,7 +1942,7 @@
       "precio_publico": 7999.0
     },
     {
-      "id": 160,
+      "id": 162,
       "categoria_pdf": "LOGIC",
       "clave_categoria": "LOGIC",
       "codigo": "810039955017",
@@ -1930,7 +1954,7 @@
       "precio_publico": 3499.0
     },
     {
-      "id": 161,
+      "id": 163,
       "categoria_pdf": "LOGIC",
       "clave_categoria": "LOGIC",
       "codigo": "810039954980",
@@ -1942,7 +1966,7 @@
       "precio_publico": 699.0
     },
     {
-      "id": 162,
+      "id": 164,
       "categoria_pdf": "LOGIC",
       "clave_categoria": "LOGIC",
       "codigo": "810039954997",
@@ -1954,7 +1978,7 @@
       "precio_publico": 699.0
     },
     {
-      "id": 163,
+      "id": 165,
       "categoria_pdf": "LOGIC",
       "clave_categoria": "LOGIC",
       "codigo": "810039954973",
@@ -1966,7 +1990,7 @@
       "precio_publico": 699.0
     },
     {
-      "id": 164,
+      "id": 166,
       "categoria_pdf": "MISCELANEOS",
       "clave_categoria": "MI...",
       "codigo": "6921958658065",
@@ -1978,7 +2002,7 @@
       "precio_publico": 8499.0
     },
     {
-      "id": 165,
+      "id": 167,
       "categoria_pdf": "MISCELANEOS",
       "clave_categoria": "MI...",
       "codigo": "6921958600651",
@@ -1986,11 +2010,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 4679.0,
+      "precio_lista_m": 5429.0,
       "precio_publico": 6999.0
     },
     {
-      "id": 166,
+      "id": 168,
       "categoria_pdf": "MISCELANEOS",
       "clave_categoria": "MI...",
       "codigo": "VITRINAROJA",
@@ -2002,7 +2026,7 @@
       "precio_publico": 7499.0
     },
     {
-      "id": 167,
+      "id": 169,
       "categoria_pdf": "MOTOROLA",
       "clave_categoria": "M...",
       "codigo": "840493603728",
@@ -2014,7 +2038,7 @@
       "precio_publico": 8028.0
     },
     {
-      "id": 168,
+      "id": 170,
       "categoria_pdf": "MOTOROLA",
       "clave_categoria": "M...",
       "codigo": "840493609355",
@@ -2026,7 +2050,7 @@
       "precio_publico": 13499.0
     },
     {
-      "id": 169,
+      "id": 171,
       "categoria_pdf": "MOTOROLA",
       "clave_categoria": "M...",
       "codigo": "8033779085291",
@@ -2038,7 +2062,7 @@
       "precio_publico": 10999.0
     },
     {
-      "id": 170,
+      "id": 172,
       "categoria_pdf": "MOTOROLA",
       "clave_categoria": "M...",
       "codigo": "8033779085277",
@@ -2050,7 +2074,7 @@
       "precio_publico": 10999.0
     },
     {
-      "id": 171,
+      "id": 173,
       "categoria_pdf": "MOTOROLA",
       "clave_categoria": "M...",
       "codigo": "840493602349",
@@ -2062,7 +2086,7 @@
       "precio_publico": 3482.0
     },
     {
-      "id": 172,
+      "id": 174,
       "categoria_pdf": "MOTOROLA",
       "clave_categoria": "M...",
       "codigo": "840493602363",
@@ -2074,7 +2098,7 @@
       "precio_publico": 3482.0
     },
     {
-      "id": 173,
+      "id": 175,
       "categoria_pdf": "MOTOROLA",
       "clave_categoria": "M...",
       "codigo": "840493602325",
@@ -2086,7 +2110,7 @@
       "precio_publico": 3482.0
     },
     {
-      "id": 174,
+      "id": 176,
       "categoria_pdf": "MOTOROLA",
       "clave_categoria": "M...",
       "codigo": "840493602394",
@@ -2098,7 +2122,7 @@
       "precio_publico": 4442.0
     },
     {
-      "id": 175,
+      "id": 177,
       "categoria_pdf": "MOTOROLA",
       "clave_categoria": "M...",
       "codigo": "840493602370",
@@ -2110,7 +2134,7 @@
       "precio_publico": 4442.0
     },
     {
-      "id": 176,
+      "id": 178,
       "categoria_pdf": "MOTOROLA",
       "clave_categoria": "M...",
       "codigo": "840493602356",
@@ -2122,7 +2146,7 @@
       "precio_publico": 4442.0
     },
     {
-      "id": 177,
+      "id": 179,
       "categoria_pdf": "MOTOROLA",
       "clave_categoria": "M...",
       "codigo": "840493602479",
@@ -2134,7 +2158,7 @@
       "precio_publico": 2499.0
     },
     {
-      "id": 178,
+      "id": 180,
       "categoria_pdf": "MOTOROLA",
       "clave_categoria": "M...",
       "codigo": "840493629537",
@@ -2146,7 +2170,7 @@
       "precio_publico": 4499.0
     },
     {
-      "id": 179,
+      "id": 181,
       "categoria_pdf": "MOTOROLA",
       "clave_categoria": "M...",
       "codigo": "840493629520",
@@ -2158,7 +2182,7 @@
       "precio_publico": 4499.0
     },
     {
-      "id": 180,
+      "id": 182,
       "categoria_pdf": "MOTOROLA",
       "clave_categoria": "M...",
       "codigo": "840493613253",
@@ -2170,7 +2194,7 @@
       "precio_publico": 5999.0
     },
     {
-      "id": 181,
+      "id": 183,
       "categoria_pdf": "MOTOROLA",
       "clave_categoria": "M...",
       "codigo": "840493613246",
@@ -2182,7 +2206,7 @@
       "precio_publico": 5999.0
     },
     {
-      "id": 182,
+      "id": 184,
       "categoria_pdf": "MOTOROLA",
       "clave_categoria": "M...",
       "codigo": "840493619057",
@@ -2194,7 +2218,7 @@
       "precio_publico": 5626.0
     },
     {
-      "id": 183,
+      "id": 185,
       "categoria_pdf": "NAOMI",
       "clave_categoria": "NAOMI",
       "codigo": "NAOMIGOL...",
@@ -2206,7 +2230,7 @@
       "precio_publico": 662.0
     },
     {
-      "id": 184,
+      "id": 186,
       "categoria_pdf": "NAOMI",
       "clave_categoria": "NAOMI",
       "codigo": "NAOMIGOL...",
@@ -2218,7 +2242,7 @@
       "precio_publico": 662.0
     },
     {
-      "id": 185,
+      "id": 187,
       "categoria_pdf": "NAOMI",
       "clave_categoria": "NAOMI",
       "codigo": "NAOMIGOL...",
@@ -2230,7 +2254,7 @@
       "precio_publico": 662.0
     },
     {
-      "id": 186,
+      "id": 188,
       "categoria_pdf": "NAOMI",
       "clave_categoria": "NAOMI",
       "codigo": "NP6800NEGRO",
@@ -2242,7 +2266,7 @@
       "precio_publico": 814.0
     },
     {
-      "id": 187,
+      "id": 189,
       "categoria_pdf": "PROMOCIONALES",
       "clave_categoria": "P...",
       "codigo": "7500338470566",
@@ -2254,7 +2278,7 @@
       "precio_publico": 99.0
     },
     {
-      "id": 188,
+      "id": 190,
       "categoria_pdf": "PROMOCIONALES",
       "clave_categoria": "P...",
       "codigo": "6972353246944",
@@ -2266,7 +2290,7 @@
       "precio_publico": 139.0
     },
     {
-      "id": 189,
+      "id": 191,
       "categoria_pdf": "PROMOCIONALES",
       "clave_categoria": "P...",
       "codigo": "6972353246946",
@@ -2278,7 +2302,7 @@
       "precio_publico": 139.0
     },
     {
-      "id": 190,
+      "id": 192,
       "categoria_pdf": "PROMOCIONALES",
       "clave_categoria": "P...",
       "codigo": "WRISTBAN...",
@@ -2290,7 +2314,7 @@
       "precio_publico": 119.0
     },
     {
-      "id": 191,
+      "id": 193,
       "categoria_pdf": "QTOUCH",
       "clave_categoria": "QT...",
       "codigo": "GOOGLETV40",
@@ -2302,7 +2326,7 @@
       "precio_publico": 3999.0
     },
     {
-      "id": 192,
+      "id": 194,
       "categoria_pdf": "QTOUCH",
       "clave_categoria": "QT...",
       "codigo": "GOOGLETV43",
@@ -2314,7 +2338,7 @@
       "precio_publico": 4449.0
     },
     {
-      "id": 193,
+      "id": 195,
       "categoria_pdf": "QTOUCH",
       "clave_categoria": "QT...",
       "codigo": "7500647001604",
@@ -2326,7 +2350,7 @@
       "precio_publico": 999.0
     },
     {
-      "id": 194,
+      "id": 196,
       "categoria_pdf": "QTOUCH",
       "clave_categoria": "QT...",
       "codigo": "7500647001598",
@@ -2338,7 +2362,7 @@
       "precio_publico": 1699.0
     },
     {
-      "id": 195,
+      "id": 197,
       "categoria_pdf": "QTOUCH",
       "clave_categoria": "QT...",
       "codigo": "7500647004124",
@@ -2350,7 +2374,7 @@
       "precio_publico": 1899.0
     },
     {
-      "id": 196,
+      "id": 198,
       "categoria_pdf": "REALME",
       "clave_categoria": "RE...",
       "codigo": "6941764465282",
@@ -2362,7 +2386,7 @@
       "precio_publico": 4309.0
     },
     {
-      "id": 197,
+      "id": 199,
       "categoria_pdf": "REALME",
       "clave_categoria": "RE...",
       "codigo": "6941764481336",
@@ -2372,30 +2396,6 @@
       "disponible": true,
       "precio_lista_m": 3659.0,
       "precio_publico": 5618.0
-    },
-    {
-      "id": 198,
-      "categoria_pdf": "REALME",
-      "clave_categoria": "RE...",
-      "codigo": "6941764487789",
-      "nombre": "REALME NOTE 80 4 GB 128 GB 4G AZUL NACIONAL",
-      "cantidad": "50+",
-      "existencia_minima": 50,
-      "disponible": true,
-      "precio_lista_m": 2499.0,
-      "precio_publico": 4999.0
-    },
-    {
-      "id": 199,
-      "categoria_pdf": "REALME",
-      "clave_categoria": "RE...",
-      "codigo": "6941764487819",
-      "nombre": "REALME NOTE 80 4 GB 128 GB 4G NEGRO NACIONAL",
-      "cantidad": "50+",
-      "existencia_minima": 50,
-      "disponible": true,
-      "precio_lista_m": 2499.0,
-      "precio_publico": 4999.0
     },
     {
       "id": 200,
@@ -3006,7 +3006,7 @@
       "cantidad": "50+",
       "existencia_minima": 50,
       "disponible": true,
-      "precio_lista_m": 1849.0,
+      "precio_lista_m": 1869.0,
       "precio_publico": 2499.0
     },
     {
@@ -3018,7 +3018,7 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 1849.0,
+      "precio_lista_m": 1869.0,
       "precio_publico": 2499.0
     },
     {
@@ -3030,7 +3030,7 @@
       "cantidad": "50+",
       "existencia_minima": 50,
       "disponible": true,
-      "precio_lista_m": 1849.0,
+      "precio_lista_m": 1869.0,
       "precio_publico": 2499.0
     },
     {
@@ -3042,7 +3042,7 @@
       "cantidad": "100+",
       "existencia_minima": 100,
       "disponible": true,
-      "precio_lista_m": 1889.0,
+      "precio_lista_m": 1909.0,
       "precio_publico": 2999.0
     },
     {
