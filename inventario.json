@@ -1,8 +1,8 @@
 {
-  "source_pdf": "1796734849_109.pdf",
+  "source_pdf": "1796756451_109.pdf",
   "report_title": "Reporte de inventario actual LISTA M",
   "lista": "M",
-  "report_datetime": "2026-12-08T07:00:48",
+  "report_datetime": "2026-12-08T01:00:51",
   "total_productos": 285,
   "total_disponibles": 285,
   "total_agotados": 0,
@@ -327,8 +327,8 @@
       "clave_categoria": "AC...",
       "codigo": "7503028873371",
       "nombre": "CONTROL SAMSUNG CE-CS315",
-      "cantidad": "10+",
-      "existencia_minima": 10,
+      "cantidad": "1+",
+      "existencia_minima": 1,
       "disponible": true,
       "precio_lista_m": 34.0,
       "precio_publico": 120.0
@@ -1527,8 +1527,8 @@
       "clave_categoria": "GA...",
       "codigo": "50036399333",
       "nombre": "JBL GO 4 VERDE",
-      "cantidad": "10+",
-      "existencia_minima": 10,
+      "cantidad": "50+",
+      "existencia_minima": 50,
       "disponible": true,
       "precio_lista_m": 519.0,
       "precio_publico": 1099.0
@@ -2022,7 +2022,7 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 2699.0,
+      "precio_lista_m": 2959.0,
       "precio_publico": 3648.0
     },
     {
@@ -2034,7 +2034,7 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 2699.0,
+      "precio_lista_m": 2959.0,
       "precio_publico": 3970.0
     },
     {
@@ -2046,7 +2046,7 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 2899.0,
+      "precio_lista_m": 3189.0,
       "precio_publico": 4979.0
     },
     {
@@ -2058,7 +2058,7 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2899.0,
+      "precio_lista_m": 3189.0,
       "precio_publico": 4979.0
     },
     {
