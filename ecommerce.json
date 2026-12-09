@@ -1,12 +1,12 @@
 {
-  "source_pdf": "1795438856_109.pdf",
+  "source_pdf": "1796821256_109.pdf",
   "report_title": "Reporte de inventario actual LISTA M",
   "lista": "ECOMMERCE",
-  "report_datetime": "2026-11-23T07:00:56",
-  "total_productos": 366,
-  "total_disponibles": 366,
+  "report_datetime": "2026-12-09T07:00:56",
+  "total_productos": 363,
+  "total_disponibles": 363,
   "total_agotados": 0,
-  "total_omitidos_cero": 0,
+  "total_omitidos_cero": 1,
   "total_omitidos_precio": 9,
   "productos": [
     {
@@ -18,8 +18,8 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 299.0,
-      "precio_publico": 501.0
+      "precio_lista_m": 319.0,
+      "precio_publico": 533.0
     },
     {
       "id": 2,
@@ -30,8 +30,8 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1499.0,
-      "precio_publico": 3016.0
+      "precio_lista_m": 1559.0,
+      "precio_publico": 3153.0
     },
     {
       "id": 3,
@@ -42,8 +42,8 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 549.0,
-      "precio_publico": 919.0
+      "precio_lista_m": 579.0,
+      "precio_publico": 967.0
     },
     {
       "id": 4,
@@ -54,8 +54,8 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1319.0,
-      "precio_publico": 2068.0
+      "precio_lista_m": 1379.0,
+      "precio_publico": 2155.0
     },
     {
       "id": 5,
@@ -66,8 +66,8 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1099.0,
-      "precio_publico": 3585.0
+      "precio_lista_m": 1149.0,
+      "precio_publico": 3738.0
     },
     {
       "id": 6,
@@ -78,8 +78,8 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 949.0,
-      "precio_publico": 1589.0
+      "precio_lista_m": 989.0,
+      "precio_publico": 1654.0
     },
     {
       "id": 7,
@@ -90,8 +90,8 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1115.35,
-      "precio_publico": 2585.0
+      "precio_lista_m": 1169.0,
+      "precio_publico": 2698.0
     },
     {
       "id": 8,
@@ -102,8 +102,8 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1299.0,
-      "precio_publico": 2099.0
+      "precio_lista_m": 1359.0,
+      "precio_publico": 2193.0
     },
     {
       "id": 9,
@@ -114,8 +114,8 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1339.0,
-      "precio_publico": 2171.0
+      "precio_lista_m": 1399.0,
+      "precio_publico": 2268.0
     },
     {
       "id": 10,
@@ -126,8 +126,8 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1579.0,
-      "precio_publico": 2585.0
+      "precio_lista_m": 1649.0,
+      "precio_publico": 2694.0
     },
     {
       "id": 11,
@@ -138,8 +138,8 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1299.0,
-      "precio_publico": 2174.0
+      "precio_lista_m": 1359.0,
+      "precio_publico": 2271.0
     },
     {
       "id": 12,
@@ -150,8 +150,8 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2049.0,
-      "precio_publico": 3430.0
+      "precio_lista_m": 2139.0,
+      "precio_publico": 3576.0
     },
     {
       "id": 13,
@@ -162,8 +162,8 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1639.0,
-      "precio_publico": 2744.0
+      "precio_lista_m": 1709.0,
+      "precio_publico": 2858.0
     },
     {
       "id": 14,
@@ -174,8 +174,8 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 159.0,
-      "precio_publico": 266.0
+      "precio_lista_m": 169.0,
+      "precio_publico": 282.0
     },
     {
       "id": 15,
@@ -186,8 +186,8 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 169.0,
-      "precio_publico": 275.0
+      "precio_lista_m": 179.0,
+      "precio_publico": 290.0
     },
     {
       "id": 16,
@@ -198,8 +198,8 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 129.0,
-      "precio_publico": 216.0
+      "precio_lista_m": 139.0,
+      "precio_publico": 233.0
     },
     {
       "id": 17,
@@ -211,7 +211,7 @@
       "existencia_minima": 1,
       "disponible": true,
       "precio_lista_m": 99.0,
-      "precio_publico": 152.0
+      "precio_publico": 165.0
     },
     {
       "id": 18,
@@ -223,7 +223,7 @@
       "existencia_minima": 1,
       "disponible": true,
       "precio_lista_m": 99.0,
-      "precio_publico": 152.0
+      "precio_publico": 165.0
     },
     {
       "id": 19,
@@ -246,7 +246,7 @@
       "cantidad": "50+",
       "existencia_minima": 50,
       "disponible": true,
-      "precio_lista_m": 1339.0,
+      "precio_lista_m": 1399.0,
       "precio_publico": 2299.0
     },
     {
@@ -258,8 +258,8 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3449.0,
-      "precio_publico": 5623.0
+      "precio_lista_m": 3589.0,
+      "precio_publico": 5851.0
     },
     {
       "id": 22,
@@ -270,7 +270,7 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 9959.0,
+      "precio_lista_m": 10359.0,
       "precio_publico": 15999.0
     },
     {
@@ -282,7 +282,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 8499.0,
+      "precio_lista_m": 8839.0,
       "precio_publico": 11049.0
     },
     {
@@ -294,7 +294,7 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4999.0,
+      "precio_lista_m": 5199.0,
       "precio_publico": 6499.0
     },
     {
@@ -306,7 +306,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4989.0,
+      "precio_lista_m": 5189.0,
       "precio_publico": 7949.0
     },
     {
@@ -318,7 +318,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4499.0,
+      "precio_lista_m": 4679.0,
       "precio_publico": 5849.0
     },
     {
@@ -330,7 +330,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 6699.0,
+      "precio_lista_m": 6969.0,
       "precio_publico": 8709.0
     },
     {
@@ -342,7 +342,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 6699.0,
+      "precio_lista_m": 6969.0,
       "precio_publico": 8709.0
     },
     {
@@ -354,7 +354,7 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 24291.37,
+      "precio_lista_m": 25269.0,
       "precio_publico": 32499.0
     },
     {
@@ -366,7 +366,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 11999.0,
+      "precio_lista_m": 12479.0,
       "precio_publico": 15599.0
     },
     {
@@ -378,7 +378,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 19999.0,
+      "precio_lista_m": 20799.0,
       "precio_publico": 25999.0
     },
     {
@@ -390,7 +390,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 7199.0,
+      "precio_lista_m": 7489.0,
       "precio_publico": 9359.0
     },
     {
@@ -402,7 +402,7 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 7299.0,
+      "precio_lista_m": 7599.0,
       "precio_publico": 9489.0
     },
     {
@@ -414,7 +414,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 7399.0,
+      "precio_lista_m": 7699.0,
       "precio_publico": 9619.0
     },
     {
@@ -426,7 +426,7 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 7299.0,
+      "precio_lista_m": 7599.0,
       "precio_publico": 9619.0
     },
     {
@@ -438,7 +438,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2999.0,
+      "precio_lista_m": 3119.0,
       "precio_publico": 3899.0
     },
     {
@@ -450,7 +450,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2999.0,
+      "precio_lista_m": 3119.0,
       "precio_publico": 3899.0
     },
     {
@@ -462,7 +462,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4319.0,
+      "precio_lista_m": 4499.0,
       "precio_publico": 5999.0
     },
     {
@@ -474,7 +474,7 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3799.0,
+      "precio_lista_m": 3959.0,
       "precio_publico": 4939.0
     },
     {
@@ -486,7 +486,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2279.0,
+      "precio_lista_m": 2379.0,
       "precio_publico": 4679.0
     },
     {
@@ -498,7 +498,7 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3799.0,
+      "precio_lista_m": 3959.0,
       "precio_publico": 4939.0
     },
     {
@@ -510,7 +510,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4329.0,
+      "precio_lista_m": 4509.0,
       "precio_publico": 6499.0
     },
     {
@@ -522,7 +522,7 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3809.0,
+      "precio_lista_m": 3969.0,
       "precio_publico": 5999.0
     },
     {
@@ -534,7 +534,7 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2499.0,
+      "precio_lista_m": 2599.0,
       "precio_publico": 4489.0
     },
     {
@@ -546,7 +546,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 8999.0,
+      "precio_lista_m": 9359.0,
       "precio_publico": 4679.0
     },
     {
@@ -558,7 +558,7 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5999.0,
+      "precio_lista_m": 6239.0,
       "precio_publico": 7799.0
     },
     {
@@ -570,7 +570,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 10469.0,
+      "precio_lista_m": 10889.0,
       "precio_publico": 13999.0
     },
     {
@@ -582,7 +582,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 8999.0,
+      "precio_lista_m": 9359.0,
       "precio_publico": 11699.0
     },
     {
@@ -594,7 +594,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 8999.0,
+      "precio_lista_m": 9359.0,
       "precio_publico": 11699.0
     },
     {
@@ -606,7 +606,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5999.0,
+      "precio_lista_m": 6239.0,
       "precio_publico": 7799.0
     },
     {
@@ -618,7 +618,7 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3899.0,
+      "precio_lista_m": 4059.0,
       "precio_publico": 5069.0
     },
     {
@@ -630,7 +630,7 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 12799.0,
+      "precio_lista_m": 13319.0,
       "precio_publico": 16639.0
     },
     {
@@ -638,15 +638,27 @@
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
+      "nombre": "828143591120 LENOVO IDEAPAD SLIM 3 15IWC11 GRIS/15in/Intel Core 3 304/8GB/SSD/...",
+      "cantidad": "1",
+      "existencia_minima": 1,
+      "disponible": true,
+      "precio_lista_m": 9289.0,
+      "precio_publico": 12999.0
+    },
+    {
+      "id": 54,
+      "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
+      "clave_categoria": "EQUIPO",
+      "codigo": "...",
       "nombre": "14IG7AOPEN LENOVO LAPTOP IDEAPAD 1 14IGL7 AZUL/14in/Intel N4020/4GB/128GB/...",
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2999.0,
+      "precio_lista_m": 3119.0,
       "precio_publico": 3899.0
     },
     {
-      "id": 54,
+      "id": 55,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
@@ -654,20 +666,8 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3589.0,
+      "precio_lista_m": 3739.0,
       "precio_publico": 4999.0
-    },
-    {
-      "id": 55,
-      "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
-      "clave_categoria": "EQUIPO",
-      "codigo": "...",
-      "nombre": "14IGL7GGR... LENOVO LAPTOP IDEAPAD 1 14IGL7 GRIS/14in/Intel N4020/4GB/128GB/W...",
-      "cantidad": "10+",
-      "existencia_minima": 10,
-      "disponible": true,
-      "precio_lista_m": 2999.0,
-      "precio_publico": 3899.0
     },
     {
       "id": 56,
@@ -675,14 +675,26 @@
       "clave_categoria": "EQUIPO",
       "codigo": "...",
       "nombre": "14IGL7GGR... LENOVO LAPTOP IDEAPAD 1 14IGL7 GRIS/14in/Intel N4020/4GB/128GB/W...",
-      "cantidad": "1+",
-      "existencia_minima": 1,
+      "cantidad": "10+",
+      "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 2399.0,
-      "precio_publico": 3119.0
+      "precio_lista_m": 3119.0,
+      "precio_publico": 3899.0
     },
     {
       "id": 57,
+      "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
+      "clave_categoria": "EQUIPO",
+      "codigo": "...",
+      "nombre": "14IGL7GGR... LENOVO LAPTOP IDEAPAD 1 14IGL7 GRIS/14in/Intel N4020/4GB/128GB/W...",
+      "cantidad": "1+",
+      "existencia_minima": 1,
+      "disponible": true,
+      "precio_lista_m": 2499.0,
+      "precio_publico": 3119.0
+    },
+    {
+      "id": 58,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
@@ -690,19 +702,7 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 2999.0,
-      "precio_publico": 3899.0
-    },
-    {
-      "id": 58,
-      "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
-      "clave_categoria": "EQUIPO",
-      "codigo": "...",
-      "nombre": "14IJL7GRADOA LENOVO LAPTOP IDEAPAD 1 14IJL7 GRIS/14in/intel N4500/4GB/SSD/128...",
-      "cantidad": "1+",
-      "existencia_minima": 1,
-      "disponible": true,
-      "precio_lista_m": 2999.0,
+      "precio_lista_m": 3119.0,
       "precio_publico": 3899.0
     },
     {
@@ -710,15 +710,27 @@
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
+      "nombre": "14IJL7GRADOA LENOVO LAPTOP IDEAPAD 1 14IJL7 GRIS/14in/intel N4500/4GB/SSD/128...",
+      "cantidad": "1+",
+      "existencia_minima": 1,
+      "disponible": true,
+      "precio_lista_m": 3119.0,
+      "precio_publico": 3899.0
+    },
+    {
+      "id": 60,
+      "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
+      "clave_categoria": "EQUIPO",
+      "codigo": "...",
       "nombre": "14IJL7GRADOB LENOVO LAPTOP IDEAPAD 1 14IJL7 GRIS/14in/intel N4500/4GB/SSD/128...",
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2399.0,
+      "precio_lista_m": 2499.0,
       "precio_publico": 3119.0
     },
     {
-      "id": 60,
+      "id": 61,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
@@ -726,11 +738,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 2999.0,
+      "precio_lista_m": 3119.0,
       "precio_publico": 3899.0
     },
     {
-      "id": 61,
+      "id": 62,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
@@ -738,11 +750,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5569.0,
+      "precio_lista_m": 5799.0,
       "precio_publico": 8499.0
     },
     {
-      "id": 62,
+      "id": 63,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
@@ -750,11 +762,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4149.0,
+      "precio_lista_m": 4319.0,
       "precio_publico": 5399.0
     },
     {
-      "id": 63,
+      "id": 64,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
@@ -762,11 +774,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 8189.0,
+      "precio_lista_m": 8519.0,
       "precio_publico": 12499.0
     },
     {
-      "id": 64,
+      "id": 65,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
@@ -774,11 +786,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 6999.0,
+      "precio_lista_m": 7279.0,
       "precio_publico": 9099.0
     },
     {
-      "id": 65,
+      "id": 66,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
@@ -786,11 +798,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3748.0,
+      "precio_lista_m": 3899.0,
       "precio_publico": 5999.0
     },
     {
-      "id": 66,
+      "id": 67,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
@@ -798,11 +810,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4999.0,
+      "precio_lista_m": 5199.0,
       "precio_publico": 6499.0
     },
     {
-      "id": 67,
+      "id": 68,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
@@ -810,11 +822,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 6809.0,
+      "precio_lista_m": 7089.0,
       "precio_publico": 5999.0
     },
     {
-      "id": 68,
+      "id": 69,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
@@ -822,11 +834,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4699.0,
+      "precio_lista_m": 4889.0,
       "precio_publico": 6109.0
     },
     {
-      "id": 69,
+      "id": 70,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
@@ -834,11 +846,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 10939.0,
+      "precio_lista_m": 11379.0,
       "precio_publico": 11999.0
     },
     {
-      "id": 70,
+      "id": 71,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
@@ -846,11 +858,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 9999.0,
+      "precio_lista_m": 10399.0,
       "precio_publico": 12999.0
     },
     {
-      "id": 71,
+      "id": 72,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
@@ -858,11 +870,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 15229.0,
+      "precio_lista_m": 15839.0,
       "precio_publico": 19999.0
     },
     {
-      "id": 72,
+      "id": 73,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
@@ -870,11 +882,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 13499.0,
+      "precio_lista_m": 14039.0,
       "precio_publico": 17549.0
     },
     {
-      "id": 73,
+      "id": 74,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
@@ -882,11 +894,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 12539.0,
+      "precio_lista_m": 13049.0,
       "precio_publico": 16999.0
     },
     {
-      "id": 74,
+      "id": 75,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "EQUIPO",
       "codigo": "...",
@@ -894,11 +906,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1439.0,
+      "precio_lista_m": 1499.0,
       "precio_publico": 1869.0
     },
     {
-      "id": 75,
+      "id": 76,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "GOOGLE",
       "codigo": "PIXEL9GRADOB",
@@ -906,11 +918,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 12069.0,
-      "precio_publico": 18966.0
+      "precio_lista_m": 12559.0,
+      "precio_publico": 19736.0
     },
     {
-      "id": 76,
+      "id": 77,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "HISENSE",
       "codigo": "6941785707989",
@@ -918,11 +930,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 939.0,
-      "precio_publico": 1070.0
+      "precio_lista_m": 979.0,
+      "precio_publico": 1118.0
     },
     {
-      "id": 77,
+      "id": 78,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "HISENSE",
       "codigo": "HISENSEU6...",
@@ -930,11 +942,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 719.0,
-      "precio_publico": 1170.0
+      "precio_lista_m": 749.0,
+      "precio_publico": 1217.0
     },
     {
-      "id": 78,
+      "id": 79,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "HONOR",
       "codigo": "6936520877225",
@@ -942,11 +954,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1559.0,
-      "precio_publico": 2999.0
+      "precio_lista_m": 1629.0,
+      "precio_publico": 3126.0
     },
     {
-      "id": 79,
+      "id": 80,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "HONOR",
       "codigo": "HONORPLAY...",
@@ -954,11 +966,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1469.0,
-      "precio_publico": 2340.0
+      "precio_lista_m": 1529.0,
+      "precio_publico": 2436.0
     },
     {
-      "id": 80,
+      "id": 81,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "HONOR",
       "codigo": "HONOR9T25...",
@@ -966,11 +978,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2519.0,
-      "precio_publico": 4123.0
+      "precio_lista_m": 2629.0,
+      "precio_publico": 4298.0
     },
     {
-      "id": 81,
+      "id": 82,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "HONOR",
       "codigo": "X5BGRADOA",
@@ -978,11 +990,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1629.0,
-      "precio_publico": 2610.0
+      "precio_lista_m": 1699.0,
+      "precio_publico": 2722.0
     },
     {
-      "id": 82,
+      "id": 83,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "HONOR",
       "codigo": "HONORX6S1...",
@@ -990,11 +1002,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2669.0,
-      "precio_publico": 4284.0
+      "precio_lista_m": 2779.0,
+      "precio_publico": 4461.0
     },
     {
-      "id": 83,
+      "id": 84,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "HONOR",
       "codigo": "HONOR8B51...",
@@ -1002,11 +1014,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4169.0,
-      "precio_publico": 6593.0
+      "precio_lista_m": 4339.0,
+      "precio_publico": 6862.0
     },
     {
-      "id": 84,
+      "id": 85,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "HUAWEI",
       "codigo": "HUAWEIPS...",
@@ -1014,11 +1026,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1669.0,
-      "precio_publico": 2677.0
+      "precio_lista_m": 1739.0,
+      "precio_publico": 2789.0
     },
     {
-      "id": 85,
+      "id": 86,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "HUAWEI",
       "codigo": "HUAWEISMA...",
@@ -1026,11 +1038,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1629.0,
-      "precio_publico": 2610.0
+      "precio_lista_m": 1699.0,
+      "precio_publico": 2722.0
     },
     {
-      "id": 86,
+      "id": 87,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "HUAWEI",
       "codigo": "HUAWEIY5OPENHUAWEI",
@@ -1038,11 +1050,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1089.0,
-      "precio_publico": 1839.0
+      "precio_lista_m": 1139.0,
+      "precio_publico": 1913.0
     },
     {
-      "id": 87,
+      "id": 88,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "HUAWEI",
       "codigo": "HUAWEIY66...",
@@ -1050,11 +1062,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1339.0,
-      "precio_publico": 2141.0
+      "precio_lista_m": 1399.0,
+      "precio_publico": 2237.0
     },
     {
-      "id": 88,
+      "id": 89,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "HUAWEI",
       "codigo": "HUAWEIY66...",
@@ -1062,35 +1074,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1669.0,
-      "precio_publico": 2677.0
-    },
-    {
-      "id": 89,
-      "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
-      "clave_categoria": "INFINIX",
-      "codigo": "GT30PROG...",
-      "nombre": "INFINIX GT 30 PRO GAME KIT (12+12)GB 256 GB OPEN BOX",
-      "cantidad": "1",
-      "existencia_minima": 1,
-      "disponible": true,
-      "precio_lista_m": 5479.0,
-      "precio_publico": 8786.0
+      "precio_lista_m": 1739.0,
+      "precio_publico": 2789.0
     },
     {
       "id": 90,
-      "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
-      "clave_categoria": "INFINIX",
-      "codigo": "GT30PRO51...",
-      "nombre": "INFINIX GT30 PRO (12+12)GB 512 GB OPEN BOX",
-      "cantidad": "1",
-      "existencia_minima": 1,
-      "disponible": true,
-      "precio_lista_m": 5729.0,
-      "precio_publico": 9205.0
-    },
-    {
-      "id": 91,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "INFINIX",
       "codigo": "HOT50PRO...",
@@ -1098,11 +1086,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2339.0,
-      "precio_publico": 3748.0
+      "precio_lista_m": 2439.0,
+      "precio_publico": 3908.0
     },
     {
-      "id": 92,
+      "id": 91,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "INFINIX",
       "codigo": "HOT60I256...",
@@ -1110,11 +1098,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2089.0,
-      "precio_publico": 2599.0
+      "precio_lista_m": 2179.0,
+      "precio_publico": 2711.0
     },
     {
-      "id": 93,
+      "id": 92,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "KGTEL",
       "codigo": "KGTELOPEN",
@@ -1122,11 +1110,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 189.0,
-      "precio_publico": 300.0
+      "precio_lista_m": 199.0,
+      "precio_publico": 315.0
     },
     {
-      "id": 94,
+      "id": 93,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "KRIK",
       "codigo": "KRAK",
@@ -1138,7 +1126,7 @@
       "precio_publico": 182.0
     },
     {
-      "id": 95,
+      "id": 94,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "KRIK",
       "codigo": "KRAK",
@@ -1146,11 +1134,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 189.0,
-      "precio_publico": 300.0
+      "precio_lista_m": 199.0,
+      "precio_publico": 315.0
     },
     {
-      "id": 96,
+      "id": 95,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "LANIX",
       "codigo": "LANIXX860...",
@@ -1158,11 +1146,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 609.0,
-      "precio_publico": 1003.0
+      "precio_lista_m": 639.0,
+      "precio_publico": 1051.0
     },
     {
-      "id": 97,
+      "id": 96,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "LANIX",
       "codigo": "LANIXX860OPENLANIX",
@@ -1170,11 +1158,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 769.0,
-      "precio_publico": 1254.0
+      "precio_lista_m": 809.0,
+      "precio_publico": 1318.0
     },
     {
-      "id": 98,
+      "id": 97,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "LOGIC",
       "codigo": "810039952481",
@@ -1182,11 +1170,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 389.0,
-      "precio_publico": 499.0
+      "precio_lista_m": 409.0,
+      "precio_publico": 523.0
     },
     {
-      "id": 99,
+      "id": 98,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "LOGIC",
       "codigo": "LOGICF6GR...",
@@ -1194,11 +1182,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 199.0,
-      "precio_publico": 249.0
+      "precio_lista_m": 209.0,
+      "precio_publico": 261.0
     },
     {
-      "id": 100,
+      "id": 99,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MISCEL...",
       "codigo": "6921958600514",
@@ -1206,11 +1194,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2759.0,
+      "precio_lista_m": 2879.0,
       "precio_publico": 3999.0
     },
     {
-      "id": 101,
+      "id": 100,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MISCEL...",
       "codigo": "AOC40OPEN",
@@ -1218,11 +1206,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2499.0,
+      "precio_lista_m": 2599.0,
       "precio_publico": 3119.0
     },
     {
-      "id": 102,
+      "id": 101,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MISCEL...",
       "codigo": "6921958643566",
@@ -1230,11 +1218,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2999.0,
+      "precio_lista_m": 3119.0,
       "precio_publico": 3999.0
     },
     {
-      "id": 103,
+      "id": 102,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MISCEL...",
       "codigo": "80313072208",
@@ -1242,11 +1230,11 @@
       "cantidad": "50+",
       "existencia_minima": 50,
       "disponible": true,
-      "precio_lista_m": 1319.0,
+      "precio_lista_m": 1379.0,
       "precio_publico": 2889.0
     },
     {
-      "id": 104,
+      "id": 103,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MISCEL...",
       "codigo": "CQLBLUE",
@@ -1254,11 +1242,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 729.0,
+      "precio_lista_m": 759.0,
       "precio_publico": 1699.01
     },
     {
-      "id": 105,
+      "id": 104,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MISCEL...",
       "codigo": "FPLBLUE",
@@ -1266,11 +1254,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 639.0,
+      "precio_lista_m": 669.0,
       "precio_publico": 1499.0
     },
     {
-      "id": 106,
+      "id": 105,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MISCEL...",
       "codigo": "CQLWHITE",
@@ -1278,11 +1266,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 729.0,
+      "precio_lista_m": 759.0,
       "precio_publico": 1699.01
     },
     {
-      "id": 107,
+      "id": 106,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MISCEL...",
       "codigo": "FLPWHITE",
@@ -1290,11 +1278,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 639.0,
+      "precio_lista_m": 669.0,
       "precio_publico": 1499.0
     },
     {
-      "id": 108,
+      "id": 107,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MISCEL...",
       "codigo": "CQLBLACK",
@@ -1302,11 +1290,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 729.0,
+      "precio_lista_m": 759.0,
       "precio_publico": 1699.01
     },
     {
-      "id": 109,
+      "id": 108,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MISCEL...",
       "codigo": "FPLBLACK",
@@ -1314,11 +1302,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 639.0,
+      "precio_lista_m": 669.0,
       "precio_publico": 1499.0
     },
     {
-      "id": 110,
+      "id": 109,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MISCEL...",
       "codigo": "MULETASL",
@@ -1326,11 +1314,11 @@
       "cantidad": "100+",
       "existencia_minima": 100,
       "disponible": true,
-      "precio_lista_m": 1369.0,
+      "precio_lista_m": 1429.0,
       "precio_publico": 4999.0
     },
     {
-      "id": 111,
+      "id": 110,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MISCEL...",
       "codigo": "WEBCAMER...",
@@ -1342,7 +1330,7 @@
       "precio_publico": 149.0
     },
     {
-      "id": 112,
+      "id": 111,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MISCEL...",
       "codigo": "WEBCAMER...",
@@ -1354,7 +1342,7 @@
       "precio_publico": 149.0
     },
     {
-      "id": 113,
+      "id": 112,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MISCEL...",
       "codigo": "444800461065",
@@ -1362,23 +1350,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 349.0,
+      "precio_lista_m": 369.0,
       "precio_publico": 399.0
     },
     {
-      "id": 114,
-      "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
-      "clave_categoria": "MOTOROLA",
-      "codigo": "MOTOE132G...",
-      "nombre": "MOTOROLA MOTO E13 2 GB 64 GB GRADO C",
-      "cantidad": "1",
-      "existencia_minima": 1,
-      "disponible": true,
-      "precio_lista_m": 699.0,
-      "precio_publico": 1103.0
-    },
-    {
-      "id": 115,
+      "id": 113,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "E7PLUS64G...",
@@ -1386,11 +1362,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1779.0,
-      "precio_publico": 2844.0
+      "precio_lista_m": 1859.0,
+      "precio_publico": 2972.0
     },
     {
-      "id": 116,
+      "id": 114,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "E7POWER6...",
@@ -1398,11 +1374,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1529.0,
-      "precio_publico": 2509.0
+      "precio_lista_m": 1599.0,
+      "precio_publico": 2621.0
     },
     {
-      "id": 117,
+      "id": 115,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOEDGE...",
@@ -1410,11 +1386,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4799.0,
-      "precio_publico": 7698.0
+      "precio_lista_m": 4999.0,
+      "precio_publico": 8019.0
     },
     {
-      "id": 118,
+      "id": 116,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOEDGE...",
@@ -1422,11 +1398,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3129.0,
-      "precio_publico": 5020.0
+      "precio_lista_m": 3259.0,
+      "precio_publico": 5229.0
     },
     {
-      "id": 119,
+      "id": 117,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOEDGE...",
@@ -1434,11 +1410,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5079.0,
-      "precio_publico": 8368.0
+      "precio_lista_m": 5289.0,
+      "precio_publico": 8705.0
     },
     {
-      "id": 120,
+      "id": 118,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOEDGE6...",
@@ -1446,11 +1422,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5309.0,
-      "precio_publico": 8535.0
+      "precio_lista_m": 5529.0,
+      "precio_publico": 8889.0
     },
     {
-      "id": 121,
+      "id": 119,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "840023295881",
@@ -1458,11 +1434,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4779.0,
-      "precio_publico": 6726.0
+      "precio_lista_m": 4979.0,
+      "precio_publico": 7006.0
     },
     {
-      "id": 122,
+      "id": 120,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG04S2...",
@@ -1470,11 +1446,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2089.0,
-      "precio_publico": 3346.0
+      "precio_lista_m": 2179.0,
+      "precio_publico": 3490.0
     },
     {
-      "id": 123,
+      "id": 121,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "840493602363",
@@ -1482,11 +1458,23 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2579.0,
-      "precio_publico": 3482.0
+      "precio_lista_m": 2959.0,
+      "precio_publico": 3648.0
     },
     {
-      "id": 124,
+      "id": 122,
+      "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
+      "clave_categoria": "MOTOROLA",
+      "codigo": "840493602370",
+      "nombre": "MOTOROLA MOTO G06 4 GB 256 GB 4G NARANJA LATINO",
+      "cantidad": "1",
+      "existencia_minima": 1,
+      "disponible": true,
+      "precio_lista_m": 3189.0,
+      "precio_publico": 4979.0
+    },
+    {
+      "id": 123,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG0625...",
@@ -1494,11 +1482,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1619.0,
-      "precio_publico": 3238.0
+      "precio_lista_m": 1689.0,
+      "precio_publico": 3378.0
     },
     {
-      "id": 125,
+      "id": 124,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "840493602387",
@@ -1506,11 +1494,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1849.0,
-      "precio_publico": 2499.0
+      "precio_lista_m": 1929.0,
+      "precio_publico": 2602.0
     },
     {
-      "id": 126,
+      "id": 125,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "G15512GBOPEN",
@@ -1518,11 +1506,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2249.0,
-      "precio_publico": 3594.0
+      "precio_lista_m": 2339.0,
+      "precio_publico": 3738.0
     },
     {
-      "id": 127,
+      "id": 126,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG206...",
@@ -1530,11 +1518,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2609.0,
-      "precio_publico": 4183.0
+      "precio_lista_m": 2719.0,
+      "precio_publico": 4359.0
     },
     {
-      "id": 128,
+      "id": 127,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG206...",
@@ -1542,11 +1530,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2089.0,
-      "precio_publico": 3346.0
+      "precio_lista_m": 2179.0,
+      "precio_publico": 3490.0
     },
     {
-      "id": 129,
+      "id": 128,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG206...",
@@ -1554,11 +1542,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1569.0,
-      "precio_publico": 2509.0
+      "precio_lista_m": 1639.0,
+      "precio_publico": 2621.0
     },
     {
-      "id": 130,
+      "id": 129,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG226...",
@@ -1566,11 +1554,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2089.0,
-      "precio_publico": 3343.0
+      "precio_lista_m": 2179.0,
+      "precio_publico": 3487.0
     },
     {
-      "id": 131,
+      "id": 130,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG226...",
@@ -1578,11 +1566,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1729.0,
-      "precio_publico": 2757.0
+      "precio_lista_m": 1799.0,
+      "precio_publico": 2869.0
     },
     {
-      "id": 132,
+      "id": 131,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "G23GRIS",
@@ -1590,11 +1578,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2499.0,
-      "precio_publico": 4309.0
+      "precio_lista_m": 2599.0,
+      "precio_publico": 4498.0
     },
     {
-      "id": 133,
+      "id": 132,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG2312...",
@@ -1602,11 +1590,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2199.0,
-      "precio_publico": 3510.0
+      "precio_lista_m": 2289.0,
+      "precio_publico": 3654.0
     },
     {
-      "id": 134,
+      "id": 133,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG2312...",
@@ -1614,11 +1602,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1759.0,
-      "precio_publico": 2811.0
+      "precio_lista_m": 1839.0,
+      "precio_publico": 2939.0
     },
     {
-      "id": 135,
+      "id": 134,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG238G...",
@@ -1626,11 +1614,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1919.0,
-      "precio_publico": 3078.0
+      "precio_lista_m": 1999.0,
+      "precio_publico": 3206.0
     },
     {
-      "id": 136,
+      "id": 135,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG2412...",
@@ -1638,11 +1626,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1549.0,
-      "precio_publico": 2474.0
+      "precio_lista_m": 1619.0,
+      "precio_publico": 2586.0
     },
     {
-      "id": 137,
+      "id": 136,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG316...",
@@ -1650,11 +1638,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2089.0,
-      "precio_publico": 3346.0
+      "precio_lista_m": 2179.0,
+      "precio_publico": 3490.0
     },
     {
-      "id": 138,
+      "id": 137,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG324G...",
@@ -1662,11 +1650,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2299.0,
-      "precio_publico": 3681.0
+      "precio_lista_m": 2399.0,
+      "precio_publico": 3841.0
     },
     {
-      "id": 139,
+      "id": 138,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG324G...",
@@ -1674,11 +1662,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1839.0,
-      "precio_publico": 2944.0
+      "precio_lista_m": 1919.0,
+      "precio_publico": 3072.0
     },
     {
-      "id": 140,
+      "id": 139,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG326G...",
@@ -1686,11 +1674,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2399.0,
-      "precio_publico": 3848.0
+      "precio_lista_m": 2499.0,
+      "precio_publico": 4008.0
     },
     {
-      "id": 141,
+      "id": 140,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG328G...",
@@ -1698,11 +1686,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2499.0,
-      "precio_publico": 4016.0
+      "precio_lista_m": 2599.0,
+      "precio_publico": 4177.0
     },
     {
-      "id": 142,
+      "id": 141,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG328G...",
@@ -1710,11 +1698,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1509.0,
-      "precio_publico": 2409.0
+      "precio_lista_m": 1579.0,
+      "precio_publico": 2521.0
     },
     {
-      "id": 143,
+      "id": 142,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG328G...",
@@ -1722,11 +1710,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2499.0,
-      "precio_publico": 4016.0
+      "precio_lista_m": 2599.0,
+      "precio_publico": 4177.0
     },
     {
-      "id": 144,
+      "id": 143,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "G35256GBG...",
@@ -1734,11 +1722,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1669.0,
-      "precio_publico": 2677.0
+      "precio_lista_m": 1739.0,
+      "precio_publico": 2789.0
     },
     {
-      "id": 145,
+      "id": 144,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "6947681564015",
@@ -1746,11 +1734,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5439.0,
-      "precio_publico": 9224.0
+      "precio_lista_m": 5659.0,
+      "precio_publico": 9604.0
     },
     {
-      "id": 146,
+      "id": 145,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG50G...",
@@ -1758,11 +1746,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2089.0,
-      "precio_publico": 3346.0
+      "precio_lista_m": 2179.0,
+      "precio_publico": 3490.0
     },
     {
-      "id": 147,
+      "id": 146,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG50OPEN",
@@ -1770,11 +1758,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2089.0,
-      "precio_publico": 3346.0
+      "precio_lista_m": 2179.0,
+      "precio_publico": 3490.0
     },
     {
-      "id": 148,
+      "id": 147,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG5212...",
@@ -1782,11 +1770,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2029.0,
-      "precio_publico": 3346.0
+      "precio_lista_m": 2119.0,
+      "precio_publico": 3490.0
     },
     {
-      "id": 149,
+      "id": 148,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG5212...",
@@ -1794,11 +1782,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1529.0,
-      "precio_publico": 2509.0
+      "precio_lista_m": 1599.0,
+      "precio_publico": 2621.0
     },
     {
-      "id": 150,
+      "id": 149,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG5212...",
@@ -1806,11 +1794,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2539.0,
-      "precio_publico": 4183.0
+      "precio_lista_m": 2649.0,
+      "precio_publico": 4359.0
     },
     {
-      "id": 151,
+      "id": 150,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG5312...",
@@ -1818,11 +1806,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2029.0,
-      "precio_publico": 3346.0
+      "precio_lista_m": 2119.0,
+      "precio_publico": 3490.0
     },
     {
-      "id": 152,
+      "id": 151,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG5312...",
@@ -1830,11 +1818,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2029.0,
-      "precio_publico": 3346.0
+      "precio_lista_m": 2119.0,
+      "precio_publico": 3490.0
     },
     {
-      "id": 153,
+      "id": 152,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG5425...",
@@ -1842,11 +1830,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2179.0,
-      "precio_publico": 3480.0
+      "precio_lista_m": 2269.0,
+      "precio_publico": 3624.0
     },
     {
-      "id": 154,
+      "id": 153,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG55OPEN",
@@ -1854,11 +1842,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3129.0,
-      "precio_publico": 5020.0
+      "precio_lista_m": 3259.0,
+      "precio_publico": 5229.0
     },
     {
-      "id": 155,
+      "id": 154,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG62G...",
@@ -1866,11 +1854,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2499.0,
-      "precio_publico": 4012.0
+      "precio_lista_m": 2599.0,
+      "precio_publico": 4173.0
     },
     {
-      "id": 156,
+      "id": 155,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG6212...",
@@ -1878,11 +1866,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1999.0,
-      "precio_publico": 3212.0
+      "precio_lista_m": 2079.0,
+      "precio_publico": 3341.0
     },
     {
-      "id": 157,
+      "id": 156,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG6212...",
@@ -1890,11 +1878,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2499.0,
-      "precio_publico": 4016.0
+      "precio_lista_m": 2599.0,
+      "precio_publico": 4177.0
     },
     {
-      "id": 158,
+      "id": 157,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG716...",
@@ -1902,11 +1890,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2169.0,
-      "precio_publico": 3463.0
+      "precio_lista_m": 2259.0,
+      "precio_publico": 3607.0
     },
     {
-      "id": 159,
+      "id": 158,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG71OPEN",
@@ -1914,11 +1902,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2639.0,
-      "precio_publico": 4351.0
+      "precio_lista_m": 2749.0,
+      "precio_publico": 4527.0
     },
     {
-      "id": 160,
+      "id": 159,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG72G...",
@@ -1926,11 +1914,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2919.0,
-      "precio_publico": 4685.0
+      "precio_lista_m": 3039.0,
+      "precio_publico": 4878.0
     },
     {
-      "id": 161,
+      "id": 160,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG72OPEN",
@@ -1938,11 +1926,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2919.0,
-      "precio_publico": 4681.0
+      "precio_lista_m": 3039.0,
+      "precio_publico": 4873.0
     },
     {
-      "id": 162,
+      "id": 161,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "840023242854",
@@ -1950,11 +1938,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2539.0,
-      "precio_publico": 4601.0
+      "precio_lista_m": 2649.0,
+      "precio_publico": 4795.0
     },
     {
-      "id": 163,
+      "id": 162,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG7325...",
@@ -1962,11 +1950,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2259.0,
-      "precio_publico": 3614.0
+      "precio_lista_m": 2359.0,
+      "precio_publico": 3774.0
     },
     {
-      "id": 164,
+      "id": 163,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG8PO...",
@@ -1974,11 +1962,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2089.0,
-      "precio_publico": 3346.0
+      "precio_lista_m": 2179.0,
+      "precio_publico": 3490.0
     },
     {
-      "id": 165,
+      "id": 164,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG8212...",
@@ -1986,11 +1974,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3329.0,
-      "precio_publico": 5355.0
+      "precio_lista_m": 3469.0,
+      "precio_publico": 5580.0
     },
     {
-      "id": 166,
+      "id": 165,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG8212...",
@@ -1998,11 +1986,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2669.0,
-      "precio_publico": 4284.0
+      "precio_lista_m": 2779.0,
+      "precio_publico": 4461.0
     },
     {
-      "id": 167,
+      "id": 166,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "MOTOG82OPEN",
@@ -2010,11 +1998,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3249.0,
-      "precio_publico": 5355.0
+      "precio_lista_m": 3379.0,
+      "precio_publico": 5580.0
     },
     {
-      "id": 168,
+      "id": 167,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "G84256GBOPEN",
@@ -2022,11 +2010,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3959.0,
-      "precio_publico": 5875.0
+      "precio_lista_m": 4119.0,
+      "precio_publico": 6112.0
     },
     {
-      "id": 169,
+      "id": 168,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "MOTOROLA",
       "codigo": "G85256GBOPEN",
@@ -2034,11 +2022,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4169.0,
-      "precio_publico": 6694.0
+      "precio_lista_m": 4339.0,
+      "precio_publico": 6967.0
     },
     {
-      "id": 170,
+      "id": 169,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "NAOMI",
       "codigo": "NP6800OPEN",
@@ -2046,11 +2034,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 459.0,
-      "precio_publico": 751.0
+      "precio_lista_m": 479.0,
+      "precio_publico": 782.0
     },
     {
-      "id": 171,
+      "id": 170,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "POCO",
       "codigo": "POCOF6512...",
@@ -2058,11 +2046,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 6779.0,
-      "precio_publico": 10879.0
+      "precio_lista_m": 7059.0,
+      "precio_publico": 11328.0
     },
     {
-      "id": 172,
+      "id": 171,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "POCO",
       "codigo": "POCOF6OPEN",
@@ -2070,11 +2058,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 7109.0,
-      "precio_publico": 11705.0
+      "precio_lista_m": 7399.0,
+      "precio_publico": 12187.0
     },
     {
-      "id": 173,
+      "id": 172,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "POCO",
       "codigo": "POCOM312...",
@@ -2082,11 +2070,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3129.0,
-      "precio_publico": 5020.0
+      "precio_lista_m": 3259.0,
+      "precio_publico": 5229.0
     },
     {
-      "id": 174,
+      "id": 173,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "POCO",
       "codigo": "POCOM5S1...",
@@ -2094,11 +2082,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1509.0,
-      "precio_publico": 2409.0
+      "precio_lista_m": 1579.0,
+      "precio_publico": 2521.0
     },
     {
-      "id": 175,
+      "id": 174,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "POCO",
       "codigo": "POCOM612...",
@@ -2106,11 +2094,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2199.0,
-      "precio_publico": 3514.0
+      "precio_lista_m": 2289.0,
+      "precio_publico": 3658.0
     },
     {
-      "id": 176,
+      "id": 175,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "POCO",
       "codigo": "POCOM625...",
@@ -2118,11 +2106,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2819.0,
-      "precio_publico": 4518.0
+      "precio_lista_m": 2939.0,
+      "precio_publico": 4710.0
     },
     {
-      "id": 177,
+      "id": 176,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "POCO",
       "codigo": "POCOM625...",
@@ -2130,11 +2118,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2819.0,
-      "precio_publico": 4518.0
+      "precio_lista_m": 2939.0,
+      "precio_publico": 4710.0
     },
     {
-      "id": 178,
+      "id": 177,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "POCO",
       "codigo": "POCOX6OPEN",
@@ -2142,11 +2130,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4479.0,
-      "precio_publico": 7196.0
+      "precio_lista_m": 4659.0,
+      "precio_publico": 7485.0
     },
     {
-      "id": 179,
+      "id": 178,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "POCO",
       "codigo": "6941812777251",
@@ -2154,11 +2142,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4389.0,
-      "precio_publico": 6838.0
+      "precio_lista_m": 4569.0,
+      "precio_publico": 7119.0
     },
     {
-      "id": 180,
+      "id": 179,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "POCO",
       "codigo": "POCOX6PRO...",
@@ -2166,11 +2154,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5779.0,
-      "precio_publico": 9289.0
+      "precio_lista_m": 6019.0,
+      "precio_publico": 9675.0
     },
     {
-      "id": 181,
+      "id": 180,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "QT1900GRADOB",
@@ -2178,11 +2166,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 509.0,
-      "precio_publico": 802.0
+      "precio_lista_m": 539.0,
+      "precio_publico": 849.0
     },
     {
-      "id": 182,
+      "id": 181,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "QT1900OPEN",
@@ -2190,11 +2178,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 579.0,
-      "precio_publico": 918.0
+      "precio_lista_m": 609.0,
+      "precio_publico": 966.0
     },
     {
-      "id": 183,
+      "id": 182,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "7500647001598",
@@ -2202,11 +2190,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1259.0,
-      "precio_publico": 1699.0
+      "precio_lista_m": 1319.0,
+      "precio_publico": 1770.0
     },
     {
-      "id": 184,
+      "id": 183,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "MONITOR22...",
@@ -2214,11 +2202,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 659.0,
-      "precio_publico": 1086.0
+      "precio_lista_m": 689.0,
+      "precio_publico": 1133.0
     },
     {
-      "id": 185,
+      "id": 184,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "QT2200GRADOB",
@@ -2226,11 +2214,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 549.0,
-      "precio_publico": 868.0
+      "precio_lista_m": 579.0,
+      "precio_publico": 915.0
     },
     {
-      "id": 186,
+      "id": 185,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "MONITOR22...",
@@ -2238,11 +2226,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 659.0,
-      "precio_publico": 1085.0
+      "precio_lista_m": 689.0,
+      "precio_publico": 1132.0
     },
     {
-      "id": 187,
+      "id": 186,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "QT2400GRADOB",
@@ -2250,11 +2238,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 629.0,
-      "precio_publico": 1003.0
+      "precio_lista_m": 659.0,
+      "precio_publico": 1051.0
     },
     {
-      "id": 188,
+      "id": 187,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "QT2400OPEN",
@@ -2262,11 +2250,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 789.0,
-      "precio_publico": 1253.0
+      "precio_lista_m": 829.0,
+      "precio_publico": 1317.0
     },
     {
-      "id": 189,
+      "id": 188,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "QT27000GR...",
@@ -2274,11 +2262,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 539.0,
-      "precio_publico": 852.0
+      "precio_lista_m": 569.0,
+      "precio_publico": 899.0
     },
     {
-      "id": 190,
+      "id": 189,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "QT27000OPEN",
@@ -2286,11 +2274,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 869.0,
-      "precio_publico": 1420.0
+      "precio_lista_m": 909.0,
+      "precio_publico": 1483.0
     },
     {
-      "id": 191,
+      "id": 190,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "7500647007576",
@@ -2298,11 +2286,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1629.0,
-      "precio_publico": 2079.0
+      "precio_lista_m": 1699.0,
+      "precio_publico": 2166.0
     },
     {
-      "id": 192,
+      "id": 191,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "ANDROIDTV...",
@@ -2310,11 +2298,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2819.0,
-      "precio_publico": 3509.0
+      "precio_lista_m": 2939.0,
+      "precio_publico": 3658.0
     },
     {
-      "id": 193,
+      "id": 192,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "QTVNETFLIX...",
@@ -2322,11 +2310,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4379.0,
-      "precio_publico": 5459.0
+      "precio_lista_m": 4559.0,
+      "precio_publico": 5683.0
     },
     {
-      "id": 194,
+      "id": 193,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "7500647009938",
@@ -2334,11 +2322,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 2119.0,
-      "precio_publico": 3299.0
+      "precio_lista_m": 2209.0,
+      "precio_publico": 3442.0
     },
     {
-      "id": 195,
+      "id": 194,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "WHALEOS32...",
@@ -2346,11 +2334,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1629.0,
-      "precio_publico": 2079.0
+      "precio_lista_m": 1699.0,
+      "precio_publico": 2166.0
     },
     {
-      "id": 196,
+      "id": 195,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "WHALEOS32...",
@@ -2358,11 +2346,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1339.0,
-      "precio_publico": 1669.0
+      "precio_lista_m": 1399.0,
+      "precio_publico": 1744.0
     },
     {
-      "id": 197,
+      "id": 196,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "WHALEOS32...",
@@ -2370,11 +2358,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1009.0,
-      "precio_publico": 1249.0
+      "precio_lista_m": 1059.0,
+      "precio_publico": 1311.0
     },
     {
-      "id": 198,
+      "id": 197,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "WHALEOS32...",
@@ -2382,11 +2370,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 1629.0,
-      "precio_publico": 2079.0
+      "precio_lista_m": 1699.0,
+      "precio_publico": 2168.0
     },
     {
-      "id": 199,
+      "id": 198,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "7500647009945",
@@ -2394,11 +2382,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 3329.0,
-      "precio_publico": 4599.0
+      "precio_lista_m": 3469.0,
+      "precio_publico": 4790.0
     },
     {
-      "id": 200,
+      "id": 199,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "QTOUCH",
       "codigo": "WHALEOS4...",
@@ -2406,11 +2394,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2499.0,
-      "precio_publico": 3899.0
+      "precio_lista_m": 2599.0,
+      "precio_publico": 4055.0
     },
     {
-      "id": 201,
+      "id": 200,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A0116GBGR...",
@@ -2418,11 +2406,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 739.0,
-      "precio_publico": 1003.0
+      "precio_lista_m": 769.0,
+      "precio_publico": 1044.0
     },
     {
-      "id": 202,
+      "id": 201,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A04E32GBG...",
@@ -2430,11 +2418,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1469.0,
-      "precio_publico": 2342.0
+      "precio_lista_m": 1529.0,
+      "precio_publico": 2438.0
     },
     {
-      "id": 203,
+      "id": 202,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A04E64GBOPEN",
@@ -2442,11 +2430,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1669.0,
-      "precio_publico": 2677.0
+      "precio_lista_m": 1739.0,
+      "precio_publico": 2789.0
     },
     {
-      "id": 204,
+      "id": 203,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "8806094583908",
@@ -2454,11 +2442,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2229.0,
-      "precio_publico": 3314.0
+      "precio_lista_m": 2319.0,
+      "precio_publico": 3455.0
     },
     {
-      "id": 205,
+      "id": 204,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A04S128GB...",
@@ -2466,11 +2454,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1879.0,
-      "precio_publico": 3011.0
+      "precio_lista_m": 1959.0,
+      "precio_publico": 3139.0
     },
     {
-      "id": 206,
+      "id": 205,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A04S64GBG...",
@@ -2478,11 +2466,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1779.0,
-      "precio_publico": 2844.0
+      "precio_lista_m": 1859.0,
+      "precio_publico": 2972.0
     },
     {
-      "id": 207,
+      "id": 206,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A05S128GB...",
@@ -2490,11 +2478,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1669.0,
-      "precio_publico": 2677.0
+      "precio_lista_m": 1739.0,
+      "precio_publico": 2789.0
     },
     {
-      "id": 208,
+      "id": 207,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "8806095229898",
@@ -2502,11 +2490,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1949.0,
-      "precio_publico": 2875.0
+      "precio_lista_m": 2029.0,
+      "precio_publico": 3001.0
     },
     {
-      "id": 209,
+      "id": 208,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "8806095355719",
@@ -2514,11 +2502,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2319.0,
-      "precio_publico": 3275.0
+      "precio_lista_m": 2419.0,
+      "precio_publico": 3410.0
     },
     {
-      "id": 210,
+      "id": 209,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A16128GBG...",
@@ -2526,11 +2514,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2579.0,
-      "precio_publico": 2871.0
+      "precio_lista_m": 2689.0,
+      "precio_publico": 2987.0
     },
     {
-      "id": 211,
+      "id": 210,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A17128GBG...",
@@ -2538,11 +2526,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2719.0,
-      "precio_publico": 4499.0
+      "precio_lista_m": 2829.0,
+      "precio_publico": 4681.0
     },
     {
-      "id": 212,
+      "id": 211,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A50GRADOA",
@@ -2550,11 +2538,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2049.0,
-      "precio_publico": 3346.0
+      "precio_lista_m": 2139.0,
+      "precio_publico": 3493.0
     },
     {
-      "id": 213,
+      "id": 212,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A50GRADOB",
@@ -2562,11 +2550,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1439.0,
-      "precio_publico": 2291.0
+      "precio_lista_m": 1499.0,
+      "precio_publico": 2387.0
     },
     {
-      "id": 214,
+      "id": 213,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A51CPOGR...",
@@ -2574,11 +2562,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2359.0,
-      "precio_publico": 3848.0
+      "precio_lista_m": 2459.0,
+      "precio_publico": 4011.0
     },
     {
-      "id": 215,
+      "id": 214,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A51128GBG...",
@@ -2586,11 +2574,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2179.0,
-      "precio_publico": 3547.0
+      "precio_lista_m": 2269.0,
+      "precio_publico": 3694.0
     },
     {
-      "id": 216,
+      "id": 215,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A51GRADOC",
@@ -2598,11 +2586,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1889.0,
-      "precio_publico": 3078.0
+      "precio_lista_m": 1969.0,
+      "precio_publico": 3208.0
     },
     {
-      "id": 217,
+      "id": 216,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A52128GBG...",
@@ -2610,11 +2598,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2899.0,
-      "precio_publico": 4719.0
+      "precio_lista_m": 3019.0,
+      "precio_publico": 4914.0
     },
     {
-      "id": 218,
+      "id": 217,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A52128GBG...",
@@ -2622,11 +2610,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2319.0,
-      "precio_publico": 3781.0
+      "precio_lista_m": 2419.0,
+      "precio_publico": 3944.0
     },
     {
-      "id": 219,
+      "id": 218,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A52128GBOPEN",
@@ -2634,11 +2622,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2899.0,
-      "precio_publico": 4719.0
+      "precio_lista_m": 3019.0,
+      "precio_publico": 4914.0
     },
     {
-      "id": 220,
+      "id": 219,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "8806094110739",
@@ -2646,11 +2634,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 3239.0,
-      "precio_publico": 5187.0
+      "precio_lista_m": 3369.0,
+      "precio_publico": 5395.0
     },
     {
-      "id": 221,
+      "id": 220,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "8806094110708",
@@ -2658,11 +2646,11 @@
       "cantidad": "100+",
       "existencia_minima": 100,
       "disponible": true,
-      "precio_lista_m": 3239.0,
-      "precio_publico": 5187.0
+      "precio_lista_m": 3369.0,
+      "precio_publico": 5395.0
     },
     {
-      "id": 222,
+      "id": 221,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A53128GBG...",
@@ -2670,23 +2658,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 3239.0,
-      "precio_publico": 5288.0
+      "precio_lista_m": 3369.0,
+      "precio_publico": 5500.0
     },
     {
-      "id": 223,
-      "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
-      "clave_categoria": "SAMSUNG",
-      "codigo": "A53128GBG...",
-      "nombre": "SAMSUNG A53 5G 6 GB 128 GB CPO GRADO B PP",
-      "cantidad": "1",
-      "existencia_minima": 1,
-      "disponible": true,
-      "precio_lista_m": 2599.0,
-      "precio_publico": 5355.0
-    },
-    {
-      "id": 224,
+      "id": 222,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "A53128GBOPEN",
@@ -2694,23 +2670,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 3239.0,
-      "precio_publico": 5187.0
+      "precio_lista_m": 3369.0,
+      "precio_publico": 5395.0
     },
     {
-      "id": 225,
-      "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
-      "clave_categoria": "SAMSUNG",
-      "codigo": "A56128GBOPEN",
-      "nombre": "SAMSUNG A56 5G 8 GB 128 GB OPEN BOX",
-      "cantidad": "1",
-      "existencia_minima": 1,
-      "disponible": true,
-      "precio_lista_m": 5209.0,
-      "precio_publico": 8360.0
-    },
-    {
-      "id": 226,
+      "id": 223,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "R530BUDS3...",
@@ -2718,11 +2682,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2539.0,
-      "precio_publico": 4183.0
+      "precio_lista_m": 2649.0,
+      "precio_publico": 4359.0
     },
     {
-      "id": 227,
+      "id": 224,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "8806095031415",
@@ -2730,11 +2694,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 299.0,
-      "precio_publico": 583.0
+      "precio_lista_m": 319.0,
+      "precio_publico": 622.0
     },
     {
-      "id": 228,
+      "id": 225,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "8806095988931",
@@ -2742,11 +2706,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5649.0,
-      "precio_publico": 8645.0
+      "precio_lista_m": 5879.0,
+      "precio_publico": 8994.0
     },
     {
-      "id": 229,
+      "id": 226,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "M55256GBG...",
@@ -2754,11 +2718,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5209.0,
-      "precio_publico": 8368.0
+      "precio_lista_m": 5419.0,
+      "precio_publico": 8705.0
     },
     {
-      "id": 230,
+      "id": 227,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "M55256GBOPEN",
@@ -2766,11 +2730,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5079.0,
-      "precio_publico": 8368.0
+      "precio_lista_m": 5289.0,
+      "precio_publico": 8705.0
     },
     {
-      "id": 231,
+      "id": 228,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "NOTE10PLU...",
@@ -2778,11 +2742,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3689.0,
-      "precio_publico": 6024.0
+      "precio_lista_m": 3839.0,
+      "precio_publico": 6269.0
     },
     {
-      "id": 232,
+      "id": 229,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "NOTE20128...",
@@ -2790,11 +2754,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5299.0,
-      "precio_publico": 8731.0
+      "precio_lista_m": 5519.0,
+      "precio_publico": 9084.0
     },
     {
-      "id": 233,
+      "id": 230,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "NOTE20128...",
@@ -2802,11 +2766,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 4399.0,
-      "precio_publico": 7141.0
+      "precio_lista_m": 4579.0,
+      "precio_publico": 7442.0
     },
     {
-      "id": 234,
+      "id": 231,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "NOTE20GR...",
@@ -2814,11 +2778,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3269.0,
-      "precio_publico": 5321.0
+      "precio_lista_m": 3409.0,
+      "precio_publico": 5549.0
     },
     {
-      "id": 235,
+      "id": 232,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "NOTE20128...",
@@ -2826,11 +2790,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 5299.0,
-      "precio_publico": 8821.0
+      "precio_lista_m": 5519.0,
+      "precio_publico": 9178.0
     },
     {
-      "id": 236,
+      "id": 233,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "NOTE20ULT...",
@@ -2838,11 +2802,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 6669.0,
-      "precio_publico": 10879.0
+      "precio_lista_m": 6939.0,
+      "precio_publico": 11319.0
     },
     {
-      "id": 237,
+      "id": 234,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "NOTE20ULT...",
@@ -2850,11 +2814,23 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5329.0,
-      "precio_publico": 8703.0
+      "precio_lista_m": 5549.0,
+      "precio_publico": 9062.0
     },
     {
-      "id": 238,
+      "id": 235,
+      "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
+      "clave_categoria": "SAMSUNG",
+      "codigo": "NOTE20ULT...",
+      "nombre": "SAMSUNG NOTE 20 ULTRA 12 GB 128 GB CPO OPEN BOX PP",
+      "cantidad": "1",
+      "existencia_minima": 1,
+      "disponible": true,
+      "precio_lista_m": 6939.0,
+      "precio_publico": 11319.0
+    },
+    {
+      "id": 236,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "NOTE20ULT...",
@@ -2862,11 +2838,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 6669.0,
-      "precio_publico": 10879.0
+      "precio_lista_m": 6939.0,
+      "precio_publico": 11319.0
     },
     {
-      "id": 239,
+      "id": 237,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S10128GBG...",
@@ -2874,11 +2850,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2499.0,
-      "precio_publico": 4183.0
+      "precio_lista_m": 2599.0,
+      "precio_publico": 4362.0
     },
     {
-      "id": 240,
+      "id": 238,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S10128GBOPEN",
@@ -2886,11 +2862,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2499.0,
-      "precio_publico": 4183.0
+      "precio_lista_m": 2599.0,
+      "precio_publico": 4362.0
     },
     {
-      "id": 241,
+      "id": 239,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S10E128GB...",
@@ -2898,11 +2874,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2359.0,
-      "precio_publico": 3848.0
+      "precio_lista_m": 2459.0,
+      "precio_publico": 4011.0
     },
     {
-      "id": 242,
+      "id": 240,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "8806092518407",
@@ -2910,11 +2886,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 6509.0,
-      "precio_publico": 10344.0
+      "precio_lista_m": 6779.0,
+      "precio_publico": 10766.0
     },
     {
-      "id": 243,
+      "id": 241,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S20FE128G...",
@@ -2922,11 +2898,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4099.0,
-      "precio_publico": 6694.0
+      "precio_lista_m": 4269.0,
+      "precio_publico": 6972.0
     },
     {
-      "id": 244,
+      "id": 242,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S20FE128G...",
@@ -2934,11 +2910,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3279.0,
-      "precio_publico": 6096.0
+      "precio_lista_m": 3419.0,
+      "precio_publico": 6356.0
     },
     {
-      "id": 245,
+      "id": 243,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S20FE128G...",
@@ -2946,11 +2922,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2459.0,
-      "precio_publico": 4016.0
+      "precio_lista_m": 2559.0,
+      "precio_publico": 4179.0
     },
     {
-      "id": 246,
+      "id": 244,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S20FE128G...",
@@ -2958,11 +2934,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 4099.0,
-      "precio_publico": 6694.0
+      "precio_lista_m": 4269.0,
+      "precio_publico": 6972.0
     },
     {
-      "id": 247,
+      "id": 245,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S20PLUS12...",
@@ -2970,11 +2946,11 @@
       "cantidad": "50+",
       "existencia_minima": 50,
       "disponible": true,
-      "precio_lista_m": 4719.0,
-      "precio_publico": 7679.0
+      "precio_lista_m": 4909.0,
+      "precio_publico": 7988.0
     },
     {
-      "id": 248,
+      "id": 246,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S20PLUS12...",
@@ -2982,11 +2958,11 @@
       "cantidad": "50+",
       "existencia_minima": 50,
       "disponible": true,
-      "precio_lista_m": 3779.0,
-      "precio_publico": 6153.0
+      "precio_lista_m": 3939.0,
+      "precio_publico": 6414.0
     },
     {
-      "id": 249,
+      "id": 247,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S20PLUS12...",
@@ -2994,11 +2970,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2829.0,
-      "precio_publico": 4393.0
+      "precio_lista_m": 2949.0,
+      "precio_publico": 4579.0
     },
     {
-      "id": 250,
+      "id": 248,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S20PLUS12...",
@@ -3006,11 +2982,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 4719.0,
-      "precio_publico": 7646.0
+      "precio_lista_m": 4909.0,
+      "precio_publico": 7954.0
     },
     {
-      "id": 251,
+      "id": 249,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S20PLUSNEGROSAMSUNG",
@@ -3018,11 +2994,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5359.0,
-      "precio_publico": 8059.0
+      "precio_lista_m": 5579.0,
+      "precio_publico": 8387.0
     },
     {
-      "id": 252,
+      "id": 250,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S20PLUS8G...",
@@ -3030,11 +3006,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 4509.0,
-      "precio_publico": 7357.0
+      "precio_lista_m": 4699.0,
+      "precio_publico": 7667.0
     },
     {
-      "id": 253,
+      "id": 251,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S20PLUS8G...",
@@ -3042,11 +3018,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 3609.0,
-      "precio_publico": 5885.0
+      "precio_lista_m": 3759.0,
+      "precio_publico": 6130.0
     },
     {
-      "id": 254,
+      "id": 252,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S20PLUS8G...",
@@ -3054,11 +3030,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2709.0,
-      "precio_publico": 4414.0
+      "precio_lista_m": 2819.0,
+      "precio_publico": 4593.0
     },
     {
-      "id": 255,
+      "id": 253,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S20PLUS8G...",
@@ -3066,11 +3042,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4509.0,
-      "precio_publico": 7337.0
+      "precio_lista_m": 4699.0,
+      "precio_publico": 7646.0
     },
     {
-      "id": 256,
+      "id": 254,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S20ULTRA1...",
@@ -3078,11 +3054,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 5499.0,
-      "precio_publico": 9205.0
+      "precio_lista_m": 5719.0,
+      "precio_publico": 9580.0
     },
     {
-      "id": 257,
+      "id": 255,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S20ULTRA1...",
@@ -3090,11 +3066,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 4409.0,
-      "precio_publico": 7364.0
+      "precio_lista_m": 4589.0,
+      "precio_publico": 7665.0
     },
     {
-      "id": 258,
+      "id": 256,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S20ULTRA1...",
@@ -3102,11 +3078,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 3389.0,
-      "precio_publico": 5522.0
+      "precio_lista_m": 3529.0,
+      "precio_publico": 5750.0
     },
     {
-      "id": 259,
+      "id": 257,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S20ULTRA1...",
@@ -3114,11 +3090,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 5499.0,
-      "precio_publico": 9205.0
+      "precio_lista_m": 5719.0,
+      "precio_publico": 9580.0
     },
     {
-      "id": 260,
+      "id": 258,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "887276503004",
@@ -3126,11 +3102,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5839.0,
-      "precio_publico": 10411.0
+      "precio_lista_m": 6079.0,
+      "precio_publico": 10834.0
     },
     {
-      "id": 261,
+      "id": 259,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S21128GBG...",
@@ -3138,11 +3114,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 5209.0,
-      "precio_publico": 8360.0
+      "precio_lista_m": 5419.0,
+      "precio_publico": 8697.0
     },
     {
-      "id": 262,
+      "id": 260,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S21128GBG...",
@@ -3150,11 +3126,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 4169.0,
-      "precio_publico": 6688.0
+      "precio_lista_m": 4339.0,
+      "precio_publico": 6961.0
     },
     {
-      "id": 263,
+      "id": 261,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S21128GBG...",
@@ -3162,11 +3138,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3129.0,
-      "precio_publico": 5020.0
+      "precio_lista_m": 3259.0,
+      "precio_publico": 5229.0
     },
     {
-      "id": 264,
+      "id": 262,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "887276556239",
@@ -3174,11 +3150,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5629.0,
-      "precio_publico": 10487.0
+      "precio_lista_m": 5859.0,
+      "precio_publico": 10915.0
     },
     {
-      "id": 265,
+      "id": 263,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S21FE128G...",
@@ -3186,11 +3162,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 4689.0,
-      "precio_publico": 7531.0
+      "precio_lista_m": 4879.0,
+      "precio_publico": 7836.0
     },
     {
-      "id": 266,
+      "id": 264,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S21FE128G...",
@@ -3198,11 +3174,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 3749.0,
-      "precio_publico": 6019.0
+      "precio_lista_m": 3899.0,
+      "precio_publico": 6260.0
     },
     {
-      "id": 267,
+      "id": 265,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S21FE128G...",
@@ -3210,11 +3186,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 4689.0,
-      "precio_publico": 7531.0
+      "precio_lista_m": 4879.0,
+      "precio_publico": 7836.0
     },
     {
-      "id": 268,
+      "id": 266,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S21FE256G...",
@@ -3222,11 +3198,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4999.0,
-      "precio_publico": 6046.0
+      "precio_lista_m": 5199.0,
+      "precio_publico": 6288.0
     },
     {
-      "id": 269,
+      "id": 267,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S21FE256G...",
@@ -3234,11 +3210,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 4999.0,
-      "precio_publico": 6046.0
+      "precio_lista_m": 5199.0,
+      "precio_publico": 6288.0
     },
     {
-      "id": 270,
+      "id": 268,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "221216467030",
@@ -3246,11 +3222,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 7869.0,
-      "precio_publico": 11466.0
+      "precio_lista_m": 8189.0,
+      "precio_publico": 11936.0
     },
     {
-      "id": 271,
+      "id": 269,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "887276466361",
@@ -3258,11 +3234,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 6599.0,
-      "precio_publico": 11206.0
+      "precio_lista_m": 6869.0,
+      "precio_publico": 11658.0
     },
     {
-      "id": 272,
+      "id": 270,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S21PLUS12...",
@@ -3270,11 +3246,11 @@
       "cantidad": "50+",
       "existencia_minima": 50,
       "disponible": true,
-      "precio_lista_m": 4099.0,
-      "precio_publico": 6688.0
+      "precio_lista_m": 4269.0,
+      "precio_publico": 6965.0
     },
     {
-      "id": 273,
+      "id": 271,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S21PLUS12...",
@@ -3282,11 +3258,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 3279.0,
-      "precio_publico": 5350.0
+      "precio_lista_m": 3419.0,
+      "precio_publico": 5578.0
     },
     {
-      "id": 274,
+      "id": 272,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S21PLUS12...",
@@ -3294,11 +3270,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2459.0,
-      "precio_publico": 4012.0
+      "precio_lista_m": 2559.0,
+      "precio_publico": 4175.0
     },
     {
-      "id": 275,
+      "id": 273,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S21PLUS12...",
@@ -3306,11 +3282,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 4099.0,
-      "precio_publico": 6694.0
+      "precio_lista_m": 4269.0,
+      "precio_publico": 6972.0
     },
     {
-      "id": 276,
+      "id": 274,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "887276581903",
@@ -3318,11 +3294,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 8969.0,
-      "precio_publico": 13390.0
+      "precio_lista_m": 9329.0,
+      "precio_publico": 13930.0
     },
     {
-      "id": 277,
+      "id": 275,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S21ULTRA1...",
@@ -3330,11 +3306,11 @@
       "cantidad": "50+",
       "existencia_minima": 50,
       "disponible": true,
-      "precio_lista_m": 6149.0,
-      "precio_publico": 10042.0
+      "precio_lista_m": 6399.0,
+      "precio_publico": 10450.0
     },
     {
-      "id": 278,
+      "id": 276,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S21ULTRA1...",
@@ -3342,11 +3318,11 @@
       "cantidad": "50+",
       "existencia_minima": 50,
       "disponible": true,
-      "precio_lista_m": 4919.0,
-      "precio_publico": 8026.0
+      "precio_lista_m": 5119.0,
+      "precio_publico": 8352.0
     },
     {
-      "id": 279,
+      "id": 277,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S21ULTRA1...",
@@ -3354,11 +3330,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3689.0,
-      "precio_publico": 6627.0
+      "precio_lista_m": 3839.0,
+      "precio_publico": 6896.0
     },
     {
-      "id": 280,
+      "id": 278,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "887276711379",
@@ -3366,11 +3342,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 7999.0,
-      "precio_publico": 12926.0
+      "precio_lista_m": 8319.0,
+      "precio_publico": 13447.0
     },
     {
-      "id": 281,
+      "id": 279,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S22128GBG...",
@@ -3378,11 +3354,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 7189.0,
-      "precio_publico": 11548.0
+      "precio_lista_m": 7479.0,
+      "precio_publico": 12014.0
     },
     {
-      "id": 282,
+      "id": 280,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S22128GBOPEN",
@@ -3390,11 +3366,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 7189.0,
-      "precio_publico": 11548.0
+      "precio_lista_m": 7479.0,
+      "precio_publico": 12014.0
     },
     {
-      "id": 283,
+      "id": 281,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "887276714332",
@@ -3402,11 +3378,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 8109.0,
-      "precio_publico": 12930.0
+      "precio_lista_m": 8439.0,
+      "precio_publico": 13459.0
     },
     {
-      "id": 284,
+      "id": 282,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S22256GBG...",
@@ -3414,11 +3390,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 7499.0,
-      "precio_publico": 12049.0
+      "precio_lista_m": 7799.0,
+      "precio_publico": 12531.0
     },
     {
-      "id": 285,
+      "id": 283,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "887276623528",
@@ -3426,11 +3402,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 9649.0,
-      "precio_publico": 14774.0
+      "precio_lista_m": 10039.0,
+      "precio_publico": 15368.0
     },
     {
-      "id": 286,
+      "id": 284,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S22PLUS12...",
@@ -3438,11 +3414,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 8329.0,
-      "precio_publico": 13332.0
+      "precio_lista_m": 8669.0,
+      "precio_publico": 13876.0
     },
     {
-      "id": 287,
+      "id": 285,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S22PLUS12...",
@@ -3450,11 +3426,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 8329.0,
-      "precio_publico": 13332.0
+      "precio_lista_m": 8669.0,
+      "precio_publico": 13876.0
     },
     {
-      "id": 288,
+      "id": 286,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S9GRADOA",
@@ -3462,11 +3438,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 2359.0,
-      "precio_publico": 3863.0
+      "precio_lista_m": 2459.0,
+      "precio_publico": 4027.0
     },
     {
-      "id": 289,
+      "id": 287,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S964GBGR...",
@@ -3474,11 +3450,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1839.0,
-      "precio_publico": 3078.0
+      "precio_lista_m": 1919.0,
+      "precio_publico": 3212.0
     },
     {
-      "id": 290,
+      "id": 288,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S9OPEN",
@@ -3486,11 +3462,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2359.0,
-      "precio_publico": 3848.0
+      "precio_lista_m": 2459.0,
+      "precio_publico": 4011.0
     },
     {
-      "id": 291,
+      "id": 289,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S9PLUSGR...",
@@ -3498,11 +3474,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3079.0,
-      "precio_publico": 5020.0
+      "precio_lista_m": 3209.0,
+      "precio_publico": 5232.0
     },
     {
-      "id": 292,
+      "id": 290,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S9PLUSGR...",
@@ -3510,11 +3486,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2459.0,
-      "precio_publico": 4016.0
+      "precio_lista_m": 2559.0,
+      "precio_publico": 4179.0
     },
     {
-      "id": 293,
+      "id": 291,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "S9PLUSOPEN",
@@ -3522,23 +3498,23 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3079.0,
-      "precio_publico": 5265.0
+      "precio_lista_m": 3209.0,
+      "precio_publico": 5487.0
     },
     {
-      "id": 294,
+      "id": 292,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "ZFLIP3256G...",
       "nombre": "SAMSUNG Z FLIP 3 8 GB 256 GB CPO GRADO C PP",
-      "cantidad": "1+",
+      "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2589.0,
-      "precio_publico": 4217.0
+      "precio_lista_m": 2699.0,
+      "precio_publico": 4396.0
     },
     {
-      "id": 295,
+      "id": 293,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "8872767894...",
@@ -3546,11 +3522,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 10409.0,
-      "precio_publico": 9999.0
+      "precio_lista_m": 10829.0,
+      "precio_publico": 10402.0
     },
     {
-      "id": 296,
+      "id": 294,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "887276765969",
@@ -3558,11 +3534,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 11449.0,
-      "precio_publico": 10999.0
+      "precio_lista_m": 11909.0,
+      "precio_publico": 11441.0
     },
     {
-      "id": 297,
+      "id": 295,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "ZFLIP5256G...",
@@ -3570,11 +3546,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 11489.0,
-      "precio_publico": 17877.0
+      "precio_lista_m": 11949.0,
+      "precio_publico": 18593.0
     },
     {
-      "id": 298,
+      "id": 296,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "ZFLIP5256G...",
@@ -3582,11 +3558,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5309.0,
-      "precio_publico": 8535.0
+      "precio_lista_m": 5529.0,
+      "precio_publico": 8889.0
     },
     {
-      "id": 299,
+      "id": 297,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "ZFLIP5256G...",
@@ -3594,11 +3570,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 11489.0,
-      "precio_publico": 17365.0
+      "precio_lista_m": 11949.0,
+      "precio_publico": 18060.0
     },
     {
-      "id": 300,
+      "id": 298,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "ZFLIP5512G...",
@@ -3606,23 +3582,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 10549.0,
-      "precio_publico": 16693.0
+      "precio_lista_m": 10979.0,
+      "precio_publico": 17373.0
     },
     {
-      "id": 301,
-      "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
-      "clave_categoria": "SAMSUNG",
-      "codigo": "ZFLIP5512G...",
-      "nombre": "SAMSUNG Z FLIP 5 8 GB 512 GB GRADO C",
-      "cantidad": "1",
-      "existencia_minima": 1,
-      "disponible": true,
-      "precio_lista_m": 5629.0,
-      "precio_publico": 9037.0
-    },
-    {
-      "id": 302,
+      "id": 299,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "ZFLIP5512G...",
@@ -3630,11 +3594,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 13189.0,
-      "precio_publico": 20597.0
+      "precio_lista_m": 13719.0,
+      "precio_publico": 21425.0
     },
     {
-      "id": 303,
+      "id": 300,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "ZFLIP6256G...",
@@ -3642,11 +3606,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 17069.0,
-      "precio_publico": 26092.0
+      "precio_lista_m": 17759.0,
+      "precio_publico": 27147.0
     },
     {
-      "id": 304,
+      "id": 301,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SAMSUNG",
       "codigo": "ZFOLD4512...",
@@ -3654,11 +3618,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 8329.0,
-      "precio_publico": 13447.0
+      "precio_lista_m": 8669.0,
+      "precio_publico": 13996.0
     },
     {
-      "id": 305,
+      "id": 302,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SKY",
       "codigo": "SKYROCK2...",
@@ -3666,11 +3630,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 199.0,
-      "precio_publico": 300.0
+      "precio_lista_m": 209.0,
+      "precio_publico": 315.0
     },
     {
-      "id": 306,
+      "id": 303,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "SKY",
       "codigo": "SKYROCK2...",
@@ -3678,11 +3642,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 189.0,
-      "precio_publico": 300.0
+      "precio_lista_m": 199.0,
+      "precio_publico": 315.0
     },
     {
-      "id": 307,
+      "id": 304,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TABLETS",
       "codigo": "IPADPRO12N...",
@@ -3690,11 +3654,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 28000.0,
+      "precio_lista_m": 29129.0,
       "precio_publico": 28000.0
     },
     {
-      "id": 308,
+      "id": 305,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TABLETS",
       "codigo": "LOGICT3GG...",
@@ -3702,11 +3666,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 719.0,
+      "precio_lista_m": 749.0,
       "precio_publico": 939.0
     },
     {
-      "id": 309,
+      "id": 306,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TABLETS",
       "codigo": "LOGICT3GG...",
@@ -3714,11 +3678,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 539.0,
+      "precio_lista_m": 569.0,
       "precio_publico": 699.0
     },
     {
-      "id": 310,
+      "id": 307,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TABLETS",
       "codigo": "LOGICT3GOPEN",
@@ -3726,11 +3690,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 899.0,
+      "precio_lista_m": 939.0,
       "precio_publico": 1169.0
     },
     {
-      "id": 311,
+      "id": 308,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TABLETS",
       "codigo": "TABX13512...",
@@ -3738,11 +3702,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3799.0,
+      "precio_lista_m": 3959.0,
       "precio_publico": 4938.7
     },
     {
-      "id": 312,
+      "id": 309,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TABLETS",
       "codigo": "8806092277823",
@@ -3750,11 +3714,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1999.0,
+      "precio_lista_m": 2079.0,
       "precio_publico": 1999.0
     },
     {
-      "id": 313,
+      "id": 310,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TABLETS",
       "codigo": "TABA9PLUS...",
@@ -3762,35 +3726,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1679.0,
+      "precio_lista_m": 1749.0,
       "precio_publico": 2189.0
     },
     {
-      "id": 314,
-      "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
-      "clave_categoria": "TABLETS",
-      "codigo": "TABA9GRADOA",
-      "nombre": "SAMSUNG GALAXY TAB A9 X110 4 GB 64 GB GRADO A",
-      "cantidad": "1",
-      "existencia_minima": 1,
-      "disponible": true,
-      "precio_lista_m": 1899.0,
-      "precio_publico": 2469.0
-    },
-    {
-      "id": 315,
-      "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
-      "clave_categoria": "TABLETS",
-      "codigo": "TABA9X1101...",
-      "nombre": "SAMSUNG GALAXY TAB A9 X110 8 GB 128 GB OPEN BOX",
-      "cantidad": "1+",
-      "existencia_minima": 1,
-      "disponible": true,
-      "precio_lista_m": 2099.0,
-      "precio_publico": 2729.0
-    },
-    {
-      "id": 316,
+      "id": 311,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TABLETS",
       "codigo": "8806090489723",
@@ -3798,11 +3738,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4499.0,
+      "precio_lista_m": 4679.0,
       "precio_publico": 4499.0
     },
     {
-      "id": 317,
+      "id": 312,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TABLETS",
       "codigo": "6941812727041",
@@ -3810,11 +3750,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2999.0,
+      "precio_lista_m": 3119.0,
       "precio_publico": 2999.0
     },
     {
-      "id": 318,
+      "id": 313,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TABLETS",
       "codigo": "6941812726907",
@@ -3822,11 +3762,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2999.0,
+      "precio_lista_m": 3119.0,
       "precio_publico": 2999.0
     },
     {
-      "id": 319,
+      "id": 314,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TCL",
       "codigo": "846042065207",
@@ -3834,11 +3774,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 11159.0,
-      "precio_publico": 11999.0
+      "precio_lista_m": 11609.0,
+      "precio_publico": 12482.0
     },
     {
-      "id": 320,
+      "id": 315,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TECHVIEW",
       "codigo": "860014222337",
@@ -3846,11 +3786,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 1479.0,
-      "precio_publico": 2200.0
+      "precio_lista_m": 1539.0,
+      "precio_publico": 2297.0
     },
     {
-      "id": 321,
+      "id": 316,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TECHVIEW",
       "codigo": "860014222313",
@@ -3858,11 +3798,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 1479.0,
-      "precio_publico": 2200.0
+      "precio_lista_m": 1539.0,
+      "precio_publico": 2297.0
     },
     {
-      "id": 322,
+      "id": 317,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TECHVIEW",
       "codigo": "S1000PROOPEN",
@@ -3870,11 +3810,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1319.0,
-      "precio_publico": 1719.0
+      "precio_lista_m": 1379.0,
+      "precio_publico": 1797.0
     },
     {
-      "id": 323,
+      "id": 318,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TECHVIEW",
       "codigo": "860014222306",
@@ -3882,11 +3822,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 1289.0,
-      "precio_publico": 1923.0
+      "precio_lista_m": 1349.0,
+      "precio_publico": 2005.0
     },
     {
-      "id": 324,
+      "id": 319,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TECHVIEW",
       "codigo": "860014222320",
@@ -3894,11 +3834,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1289.0,
-      "precio_publico": 1923.0
+      "precio_lista_m": 1349.0,
+      "precio_publico": 2005.0
     },
     {
-      "id": 325,
+      "id": 320,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TECHVIEW",
       "codigo": "S15PROOPEN",
@@ -3906,11 +3846,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1159.0,
-      "precio_publico": 1509.0
+      "precio_lista_m": 1209.0,
+      "precio_publico": 1574.0
     },
     {
-      "id": 326,
+      "id": 321,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "TECNO",
       "codigo": "4894947016868",
@@ -3918,11 +3858,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1819.0,
-      "precio_publico": 2844.0
+      "precio_lista_m": 1899.0,
+      "precio_publico": 2963.0
     },
     {
-      "id": 327,
+      "id": 322,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XANDOS",
       "codigo": "X5ROJO",
@@ -3930,11 +3870,11 @@
       "cantidad": "10+",
       "existencia_minima": 10,
       "disponible": true,
-      "precio_lista_m": 399.0,
-      "precio_publico": 559.0
+      "precio_lista_m": 419.0,
+      "precio_publico": 586.0
     },
     {
-      "id": 328,
+      "id": 323,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "XIAOMI1225...",
@@ -3942,11 +3882,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4169.0,
-      "precio_publico": 6694.0
+      "precio_lista_m": 4339.0,
+      "precio_publico": 6967.0
     },
     {
-      "id": 329,
+      "id": 324,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "XIAOMI1225...",
@@ -3954,11 +3894,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5209.0,
-      "precio_publico": 8368.0
+      "precio_lista_m": 5419.0,
+      "precio_publico": 8705.0
     },
     {
-      "id": 330,
+      "id": 325,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "69418127266...",
@@ -3966,11 +3906,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 11679.0,
-      "precio_publico": 11499.0
+      "precio_lista_m": 12149.0,
+      "precio_publico": 11960.0
     },
     {
-      "id": 331,
+      "id": 326,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "6941812726662",
@@ -3978,11 +3918,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 11679.0,
-      "precio_publico": 11499.0
+      "precio_lista_m": 12149.0,
+      "precio_publico": 11960.0
     },
     {
-      "id": 332,
+      "id": 327,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "6941812734230",
@@ -3990,11 +3930,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 14719.0,
-      "precio_publico": 14499.0
+      "precio_lista_m": 15309.0,
+      "precio_publico": 15085.0
     },
     {
-      "id": 333,
+      "id": 328,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "6941812738894",
@@ -4002,11 +3942,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 14719.0,
-      "precio_publico": 14499.0
+      "precio_lista_m": 15309.0,
+      "precio_publico": 15085.0
     },
     {
-      "id": 334,
+      "id": 329,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "6941812738948",
@@ -4014,11 +3954,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 12689.0,
-      "precio_publico": 12499.0
+      "precio_lista_m": 13199.0,
+      "precio_publico": 13008.0
     },
     {
-      "id": 335,
+      "id": 330,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "6941812738962",
@@ -4026,11 +3966,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 12689.0,
-      "precio_publico": 12499.0
+      "precio_lista_m": 13199.0,
+      "precio_publico": 13008.0
     },
     {
-      "id": 336,
+      "id": 331,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "XIAOMI14T5...",
@@ -4038,11 +3978,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 12179.0,
-      "precio_publico": 19578.0
+      "precio_lista_m": 12669.0,
+      "precio_publico": 20362.0
     },
     {
-      "id": 337,
+      "id": 332,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "NOTE11128...",
@@ -4050,11 +3990,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 5079.0,
-      "precio_publico": 7203.0
+      "precio_lista_m": 5289.0,
+      "precio_publico": 7493.0
     },
     {
-      "id": 338,
+      "id": 333,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "6934177760990",
@@ -4062,11 +4002,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1849.0,
-      "precio_publico": 3016.0
+      "precio_lista_m": 1929.0,
+      "precio_publico": 3140.0
     },
     {
-      "id": 339,
+      "id": 334,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "6934177778766",
@@ -4074,11 +4014,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1979.0,
-      "precio_publico": 2693.0
+      "precio_lista_m": 2059.0,
+      "precio_publico": 2808.0
     },
     {
-      "id": 340,
+      "id": 335,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "REDMI105G...",
@@ -4086,11 +4026,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1729.0,
-      "precio_publico": 2760.0
+      "precio_lista_m": 1799.0,
+      "precio_publico": 2872.0
     },
     {
-      "id": 341,
+      "id": 336,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "XIAOMIREDM...",
@@ -4098,11 +4038,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2979.0,
-      "precio_publico": 4769.0
+      "precio_lista_m": 3099.0,
+      "precio_publico": 4961.0
     },
     {
-      "id": 342,
+      "id": 337,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "6941812745168",
@@ -4110,11 +4050,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 10149.0,
-      "precio_publico": 9999.0
+      "precio_lista_m": 10559.0,
+      "precio_publico": 10402.0
     },
     {
-      "id": 343,
+      "id": 338,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "REDMI9I64G...",
@@ -4122,11 +4062,35 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1569.0,
-      "precio_publico": 2507.0
+      "precio_lista_m": 1639.0,
+      "precio_publico": 2619.0
     },
     {
-      "id": 344,
+      "id": 339,
+      "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
+      "clave_categoria": "XIAOMI",
+      "codigo": "6932554493387",
+      "nombre": "XIAOMI REDMI A7 PRO 4 GB 128 GB 4G NEGRO NACIONAL PJ",
+      "cantidad": "1+",
+      "existencia_minima": 1,
+      "disponible": true,
+      "precio_lista_m": 2679.0,
+      "precio_publico": 3433.0
+    },
+    {
+      "id": 340,
+      "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
+      "clave_categoria": "XIAOMI",
+      "codigo": "6932554493455",
+      "nombre": "XIAOMI REDMI A7 PRO 4 GB 128 GB 4G VERDE NACIONAL PJ",
+      "cantidad": "1+",
+      "existencia_minima": 1,
+      "disponible": true,
+      "precio_lista_m": 2679.0,
+      "precio_publico": 3433.0
+    },
+    {
+      "id": 341,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "REDMINOTE...",
@@ -4134,11 +4098,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2259.0,
-      "precio_publico": 3614.0
+      "precio_lista_m": 2359.0,
+      "precio_publico": 3774.0
     },
     {
-      "id": 345,
+      "id": 342,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "NOTE10S12...",
@@ -4146,11 +4110,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3129.0,
-      "precio_publico": 3681.0
+      "precio_lista_m": 3259.0,
+      "precio_publico": 3834.0
     },
     {
-      "id": 346,
+      "id": 343,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "REDMINOTE...",
@@ -4158,11 +4122,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2499.0,
-      "precio_publico": 4016.0
+      "precio_lista_m": 2599.0,
+      "precio_publico": 4177.0
     },
     {
-      "id": 347,
+      "id": 344,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "NOTE10S12...",
@@ -4170,11 +4134,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3129.0,
-      "precio_publico": 5020.0
+      "precio_lista_m": 3259.0,
+      "precio_publico": 5229.0
     },
     {
-      "id": 348,
+      "id": 345,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "NOTE12128...",
@@ -4182,11 +4146,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1829.0,
-      "precio_publico": 2928.0
+      "precio_lista_m": 1909.0,
+      "precio_publico": 3056.0
     },
     {
-      "id": 349,
+      "id": 346,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "NOTE13PRO...",
@@ -4194,11 +4158,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3129.0,
-      "precio_publico": 5016.0
+      "precio_lista_m": 3259.0,
+      "precio_publico": 5224.0
     },
     {
-      "id": 350,
+      "id": 347,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "NOTE13PRO...",
@@ -4206,11 +4170,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3859.0,
-      "precio_publico": 6186.0
+      "precio_lista_m": 4019.0,
+      "precio_publico": 6442.0
     },
     {
-      "id": 351,
+      "id": 348,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "REDMINOTE...",
@@ -4218,11 +4182,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2259.0,
-      "precio_publico": 3614.0
+      "precio_lista_m": 2359.0,
+      "precio_publico": 3774.0
     },
     {
-      "id": 352,
+      "id": 349,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "REDMINOTE...",
@@ -4230,11 +4194,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2819.0,
-      "precio_publico": 4518.0
+      "precio_lista_m": 2939.0,
+      "precio_publico": 4710.0
     },
     {
-      "id": 353,
+      "id": 350,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "REDMINOTE...",
@@ -4242,11 +4206,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4269.0,
-      "precio_publico": 7022.0
+      "precio_lista_m": 4449.0,
+      "precio_publico": 7311.0
     },
     {
-      "id": 354,
+      "id": 351,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "REDMINOTE...",
@@ -4254,23 +4218,23 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 6249.0,
-      "precio_publico": 10042.0
+      "precio_lista_m": 6499.0,
+      "precio_publico": 10444.0
     },
     {
-      "id": 355,
+      "id": 352,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "NOTE14S25...",
       "nombre": "XIAOMI REDMI NOTE 14S 8 GB 256 GB OPEN BOX",
-      "cantidad": "1",
+      "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3559.0,
-      "precio_publico": 5852.0
+      "precio_lista_m": 3709.0,
+      "precio_publico": 6093.0
     },
     {
-      "id": 356,
+      "id": 353,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554482442",
@@ -4278,11 +4242,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 3829.0,
-      "precio_publico": 5564.0
+      "precio_lista_m": 3989.0,
+      "precio_publico": 5798.0
     },
     {
-      "id": 357,
+      "id": 354,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "NOTE15PRO...",
@@ -4290,11 +4254,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 4689.0,
-      "precio_publico": 7524.0
+      "precio_lista_m": 4879.0,
+      "precio_publico": 7829.0
     },
     {
-      "id": 358,
+      "id": 355,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "XIAOMI",
       "codigo": "REDMINOTE...",
@@ -4302,11 +4266,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2399.0,
-      "precio_publico": 3848.0
+      "precio_lista_m": 2499.0,
+      "precio_publico": 4008.0
     },
     {
-      "id": 359,
+      "id": 356,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "ZTE",
       "codigo": "L210GRADOA",
@@ -4314,11 +4278,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1049.0,
-      "precio_publico": 1672.0
+      "precio_lista_m": 1099.0,
+      "precio_publico": 1752.0
     },
     {
-      "id": 360,
+      "id": 357,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "ZTE",
       "codigo": "L210GRADOB",
@@ -4326,11 +4290,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 839.0,
-      "precio_publico": 1337.0
+      "precio_lista_m": 879.0,
+      "precio_publico": 1401.0
     },
     {
-      "id": 361,
+      "id": 358,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "ZTE",
       "codigo": "L210GRADOC",
@@ -4338,11 +4302,11 @@
       "cantidad": "1",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 629.0,
-      "precio_publico": 1003.0
+      "precio_lista_m": 659.0,
+      "precio_publico": 1051.0
     },
     {
-      "id": 362,
+      "id": 359,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "ZTE",
       "codigo": "L210OPEN",
@@ -4350,11 +4314,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 1049.0,
-      "precio_publico": 1672.0
+      "precio_lista_m": 1099.0,
+      "precio_publico": 1752.0
     },
     {
-      "id": 363,
+      "id": 360,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "ZTE",
       "codigo": "ZTEBLADEL...",
@@ -4362,11 +4326,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 739.0,
-      "precio_publico": 1170.0
+      "precio_lista_m": 769.0,
+      "precio_publico": 1217.0
     },
     {
-      "id": 364,
+      "id": 361,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "ZTE",
       "codigo": "ZTEBLADEL...",
@@ -4374,11 +4338,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 819.0,
-      "precio_publico": 1337.0
+      "precio_lista_m": 859.0,
+      "precio_publico": 1401.0
     },
     {
-      "id": 365,
+      "id": 362,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "ZTE",
       "codigo": "ZTEBLADEL...",
@@ -4386,11 +4350,11 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 649.0,
-      "precio_publico": 1070.0
+      "precio_lista_m": 679.0,
+      "precio_publico": 1118.0
     },
     {
-      "id": 366,
+      "id": 363,
       "categoria_pdf": "Categoria Codigo Producto Cantidad Lista M Precio Público",
       "clave_categoria": "ZTE",
       "codigo": "ZTENUBIAOPEN",
@@ -4398,10 +4362,10 @@
       "cantidad": "1+",
       "existencia_minima": 1,
       "disponible": true,
-      "precio_lista_m": 2439.0,
-      "precio_publico": 4016.0
+      "precio_lista_m": 2539.0,
+      "precio_publico": 4177.0
     }
   ],
   "source_type": "pdf_ecommerce_filtrado",
-  "total_omitidos_categoria": 168
+  "total_omitidos_categoria": 171
 }
