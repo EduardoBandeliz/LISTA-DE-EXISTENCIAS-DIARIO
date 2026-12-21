@@ -1,13 +1,13 @@
 {
-  "source_pdf": "1797685248_109.pdf",
+  "source_pdf": "1797858050_109.pdf",
   "report_title": "Reporte de inventario actual LISTA M",
   "lista": "M",
-  "report_datetime": "2026-12-19T07:00:48",
-  "total_productos": 290,
-  "total_disponibles": 290,
+  "report_datetime": "2026-12-21T07:00:50",
+  "total_productos": 288,
+  "total_disponibles": 288,
   "total_agotados": 0,
-  "total_omitidos_cero": 74,
-  "total_omitidos_precio": 19,
+  "total_omitidos_cero": 77,
+  "total_omitidos_precio": 18,
   "productos": [
     {
       "id": 1,
@@ -27,8 +27,8 @@
       "clave_categoria": "AC...",
       "codigo": "842243014204",
       "nombre": "ADATA MICRO SD 128GB AUSDX128GUICL10A",
-      "cantidad": "10+",
-      "existencia_minima": 10,
+      "cantidad": "1+",
+      "existencia_minima": 1,
       "disponible": true,
       "precio_lista_m": 329.0,
       "precio_publico": 489.0
@@ -763,7 +763,7 @@
       "existencia_minima": 50,
       "disponible": true,
       "precio_lista_m": 389.0,
-      "precio_publico": 566.0
+      "precio_publico": 934.0
     },
     {
       "id": 64,
@@ -775,7 +775,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 399.0,
-      "precio_publico": 538.0
+      "precio_publico": 807.0
     },
     {
       "id": 65,
@@ -847,7 +847,7 @@
       "existencia_minima": 50,
       "disponible": true,
       "precio_lista_m": 2339.0,
-      "precio_publico": 3241.0
+      "precio_publico": 3889.0
     },
     {
       "id": 71,
@@ -859,7 +859,7 @@
       "existencia_minima": 50,
       "disponible": true,
       "precio_lista_m": 2339.0,
-      "precio_publico": 3241.0
+      "precio_publico": 3889.0
     },
     {
       "id": 72,
@@ -907,7 +907,7 @@
       "existencia_minima": 50,
       "disponible": true,
       "precio_lista_m": 559.0,
-      "precio_publico": 706.0
+      "precio_publico": 1165.0
     },
     {
       "id": 76,
@@ -919,7 +919,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 409.0,
-      "precio_publico": 493.0
+      "precio_publico": 740.0
     },
     {
       "id": 77,
@@ -931,7 +931,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 409.0,
-      "precio_publico": 493.0
+      "precio_publico": 814.0
     },
     {
       "id": 78,
@@ -943,7 +943,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 1779.0,
-      "precio_publico": 2444.0
+      "precio_publico": 2933.0
     },
     {
       "id": 79,
@@ -955,7 +955,7 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 279.0,
-      "precio_publico": 344.0
+      "precio_publico": 568.0
     },
     {
       "id": 80,
@@ -967,7 +967,7 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 279.0,
-      "precio_publico": 344.0
+      "precio_publico": 516.0
     },
     {
       "id": 81,
@@ -979,7 +979,7 @@
       "existencia_minima": 1,
       "disponible": true,
       "precio_lista_m": 279.0,
-      "precio_publico": 344.0
+      "precio_publico": 516.0
     },
     {
       "id": 82,
@@ -991,7 +991,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 609.0,
-      "precio_publico": 754.0
+      "precio_publico": 1244.0
     },
     {
       "id": 83,
@@ -1003,7 +1003,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 499.0,
-      "precio_publico": 676.0
+      "precio_publico": 1115.0
     },
     {
       "id": 84,
@@ -1015,7 +1015,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 499.0,
-      "precio_publico": 676.0
+      "precio_publico": 1115.0
     },
     {
       "id": 85,
@@ -1027,7 +1027,7 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 229.0,
-      "precio_publico": 358.0
+      "precio_publico": 591.0
     },
     {
       "id": 86,
@@ -1039,7 +1039,7 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 229.0,
-      "precio_publico": 358.0
+      "precio_publico": 537.0
     },
     {
       "id": 87,
@@ -1051,7 +1051,7 @@
       "existencia_minima": 50,
       "disponible": true,
       "precio_lista_m": 229.0,
-      "precio_publico": 358.0
+      "precio_publico": 591.0
     },
     {
       "id": 88,
@@ -1063,7 +1063,7 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 229.0,
-      "precio_publico": 358.0
+      "precio_publico": 591.0
     },
     {
       "id": 89,
@@ -1075,7 +1075,7 @@
       "existencia_minima": 50,
       "disponible": true,
       "precio_lista_m": 329.0,
-      "precio_publico": 455.0
+      "precio_publico": 683.0
     },
     {
       "id": 90,
@@ -1087,7 +1087,7 @@
       "existencia_minima": 50,
       "disponible": true,
       "precio_lista_m": 329.0,
-      "precio_publico": 455.0
+      "precio_publico": 683.0
     },
     {
       "id": 91,
@@ -1099,7 +1099,7 @@
       "existencia_minima": 50,
       "disponible": true,
       "precio_lista_m": 329.0,
-      "precio_publico": 455.0
+      "precio_publico": 683.0
     },
     {
       "id": 92,
@@ -1111,7 +1111,7 @@
       "existencia_minima": 50,
       "disponible": true,
       "precio_lista_m": 179.0,
-      "precio_publico": 409.0
+      "precio_publico": 675.0
     },
     {
       "id": 93,
@@ -1123,7 +1123,7 @@
       "existencia_minima": 50,
       "disponible": true,
       "precio_lista_m": 179.0,
-      "precio_publico": 409.0
+      "precio_publico": 675.0
     },
     {
       "id": 94,
@@ -1135,7 +1135,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 179.0,
-      "precio_publico": 409.0
+      "precio_publico": 675.0
     },
     {
       "id": 95,
@@ -1147,7 +1147,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 179.0,
-      "precio_publico": 409.0
+      "precio_publico": 614.0
     },
     {
       "id": 96,
@@ -1159,7 +1159,7 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 179.0,
-      "precio_publico": 409.0
+      "precio_publico": 614.0
     },
     {
       "id": 97,
@@ -1171,7 +1171,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 179.0,
-      "precio_publico": 409.0
+      "precio_publico": 614.0
     },
     {
       "id": 98,
@@ -1183,7 +1183,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 189.0,
-      "precio_publico": 349.0
+      "precio_publico": 524.0
     },
     {
       "id": 99,
@@ -1195,7 +1195,7 @@
       "existencia_minima": 50,
       "disponible": true,
       "precio_lista_m": 189.0,
-      "precio_publico": 349.0
+      "precio_publico": 576.0
     },
     {
       "id": 100,
@@ -1207,7 +1207,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 189.0,
-      "precio_publico": 349.0
+      "precio_publico": 576.0
     },
     {
       "id": 101,
@@ -1219,7 +1219,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 189.0,
-      "precio_publico": 349.0
+      "precio_publico": 524.0
     },
     {
       "id": 102,
@@ -1231,7 +1231,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 189.0,
-      "precio_publico": 349.0
+      "precio_publico": 524.0
     },
     {
       "id": 103,
@@ -1243,7 +1243,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 189.0,
-      "precio_publico": 349.0
+      "precio_publico": 576.0
     },
     {
       "id": 104,
@@ -1855,7 +1855,7 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 2109.0,
-      "precio_publico": 3125.0
+      "precio_publico": 3750.0
     },
     {
       "id": 155,
@@ -1867,7 +1867,7 @@
       "existencia_minima": 1,
       "disponible": true,
       "precio_lista_m": 2109.0,
-      "precio_publico": 3125.0
+      "precio_publico": 3750.0
     },
     {
       "id": 156,
@@ -1879,7 +1879,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 1759.0,
-      "precio_publico": 3489.0
+      "precio_publico": 3499.0
     },
     {
       "id": 157,
@@ -2107,7 +2107,7 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 2959.0,
-      "precio_publico": 3499.0
+      "precio_publico": 4549.0
     },
     {
       "id": 176,
@@ -2119,7 +2119,7 @@
       "existencia_minima": 1,
       "disponible": true,
       "precio_lista_m": 2959.0,
-      "precio_publico": 3499.0
+      "precio_publico": 4549.0
     },
     {
       "id": 177,
@@ -2131,7 +2131,7 @@
       "existencia_minima": 1,
       "disponible": true,
       "precio_lista_m": 3189.0,
-      "precio_publico": 3799.0
+      "precio_publico": 4939.0
     },
     {
       "id": 178,
@@ -2143,7 +2143,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 2229.0,
-      "precio_publico": 2610.0
+      "precio_publico": 3915.0
     },
     {
       "id": 179,
@@ -2227,7 +2227,7 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 5359.0,
-      "precio_publico": 7550.0
+      "precio_publico": 7857.0
     },
     {
       "id": 186,
@@ -2263,7 +2263,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 429.0,
-      "precio_publico": 662.0
+      "precio_publico": 1092.0
     },
     {
       "id": 189,
@@ -2275,7 +2275,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 429.0,
-      "precio_publico": 662.0
+      "precio_publico": 1092.0
     },
     {
       "id": 190,
@@ -2287,7 +2287,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 429.0,
-      "precio_publico": 662.0
+      "precio_publico": 1092.0
     },
     {
       "id": 191,
@@ -2299,7 +2299,7 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 519.0,
-      "precio_publico": 857.0
+      "precio_publico": 1415.0
     },
     {
       "id": 192,
@@ -2347,7 +2347,7 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 3049.0,
-      "precio_publico": 3999.0
+      "precio_publico": 4799.0
     },
     {
       "id": 196,
@@ -2359,7 +2359,7 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 3579.0,
-      "precio_publico": 4449.0
+      "precio_publico": 5339.0
     },
     {
       "id": 197,
@@ -2371,7 +2371,7 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 859.0,
-      "precio_publico": 1043.0
+      "precio_publico": 1565.0
     },
     {
       "id": 198,
@@ -2383,7 +2383,7 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 1319.0,
-      "precio_publico": 1770.0
+      "precio_publico": 2655.0
     },
     {
       "id": 199,
@@ -2395,7 +2395,7 @@
       "existencia_minima": 1,
       "disponible": true,
       "precio_lista_m": 1489.0,
-      "precio_publico": 1980.0
+      "precio_publico": 2970.0
     },
     {
       "id": 200,
@@ -2407,7 +2407,7 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 2529.0,
-      "precio_publico": 6498.0
+      "precio_publico": 6499.0
     },
     {
       "id": 201,
@@ -2623,7 +2623,7 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 2939.0,
-      "precio_publico": 3640.0
+      "precio_publico": 4368.0
     },
     {
       "id": 219,
@@ -2635,7 +2635,7 @@
       "existencia_minima": 1,
       "disponible": true,
       "precio_lista_m": 2939.0,
-      "precio_publico": 3640.0
+      "precio_publico": 4368.0
     },
     {
       "id": 220,
@@ -2695,7 +2695,7 @@
       "existencia_minima": 1,
       "disponible": true,
       "precio_lista_m": 5369.0,
-      "precio_publico": 7059.0
+      "precio_publico": 7169.0
     },
     {
       "id": 225,
@@ -2719,7 +2719,7 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 5369.0,
-      "precio_publico": 7059.0
+      "precio_publico": 7169.0
     },
     {
       "id": 227,
@@ -2767,7 +2767,7 @@
       "existencia_minima": 50,
       "disponible": true,
       "precio_lista_m": 8209.0,
-      "precio_publico": 11696.0
+      "precio_publico": 11877.0
     },
     {
       "id": 231,
@@ -2779,22 +2779,10 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 8209.0,
-      "precio_publico": 11696.0
+      "precio_publico": 11877.0
     },
     {
       "id": 232,
-      "categoria_pdf": "SAMSUNG",
-      "clave_categoria": "SA...",
-      "codigo": "8806099052621",
-      "nombre": "SAMSUNG A57 5G 8 GB 128 GB 5G GRIS LATINO",
-      "cantidad": "1",
-      "existencia_minima": 1,
-      "disponible": true,
-      "precio_lista_m": 7739.0,
-      "precio_publico": 12108.0
-    },
-    {
-      "id": 233,
       "categoria_pdf": "SAMSUNG",
       "clave_categoria": "SA...",
       "codigo": "8806099057251",
@@ -2806,7 +2794,7 @@
       "precio_publico": 12305.0
     },
     {
-      "id": 234,
+      "id": 233,
       "categoria_pdf": "SAMSUNG",
       "clave_categoria": "SA...",
       "codigo": "8806095655642",
@@ -2818,7 +2806,7 @@
       "precio_publico": 4593.0
     },
     {
-      "id": 235,
+      "id": 234,
       "categoria_pdf": "SAMSUNG",
       "clave_categoria": "SA...",
       "codigo": "8806095655741",
@@ -2830,7 +2818,7 @@
       "precio_publico": 4593.0
     },
     {
-      "id": 236,
+      "id": 235,
       "categoria_pdf": "SAMSUNG",
       "clave_categoria": "SA...",
       "codigo": "8806095658339",
@@ -2842,7 +2830,7 @@
       "precio_publico": 6268.0
     },
     {
-      "id": 237,
+      "id": 236,
       "categoria_pdf": "SAMSUNG",
       "clave_categoria": "SA...",
       "codigo": "8806095658353",
@@ -2854,7 +2842,7 @@
       "precio_publico": 6268.0
     },
     {
-      "id": 238,
+      "id": 237,
       "categoria_pdf": "SAMSUNG",
       "clave_categoria": "SA...",
       "codigo": "S23NEGROA...",
@@ -2866,7 +2854,7 @@
       "precio_publico": 10054.0
     },
     {
-      "id": 239,
+      "id": 238,
       "categoria_pdf": "SAMSUNG",
       "clave_categoria": "SA...",
       "codigo": "8806099433277",
@@ -2878,7 +2866,7 @@
       "precio_publico": 18936.0
     },
     {
-      "id": 240,
+      "id": 239,
       "categoria_pdf": "SAMSUNG",
       "clave_categoria": "SA...",
       "codigo": "8806099433376",
@@ -2890,7 +2878,7 @@
       "precio_publico": 18936.0
     },
     {
-      "id": 241,
+      "id": 240,
       "categoria_pdf": "SAMSUNG",
       "clave_categoria": "SA...",
       "codigo": "8806099433154",
@@ -2902,7 +2890,7 @@
       "precio_publico": 20072.0
     },
     {
-      "id": 242,
+      "id": 241,
       "categoria_pdf": "SAMSUNG",
       "clave_categoria": "SA...",
       "codigo": "8806099433253",
@@ -2914,7 +2902,7 @@
       "precio_publico": 20072.0
     },
     {
-      "id": 243,
+      "id": 242,
       "categoria_pdf": "SAMSUNG",
       "clave_categoria": "SA...",
       "codigo": "8806099433352",
@@ -2926,7 +2914,7 @@
       "precio_publico": 20072.0
     },
     {
-      "id": 244,
+      "id": 243,
       "categoria_pdf": "SAMSUNG",
       "clave_categoria": "SA...",
       "codigo": "8806099433093",
@@ -2938,7 +2926,7 @@
       "precio_publico": 21851.0
     },
     {
-      "id": 245,
+      "id": 244,
       "categoria_pdf": "SAMSUNG",
       "clave_categoria": "SA...",
       "codigo": "8806099433185",
@@ -2950,7 +2938,7 @@
       "precio_publico": 21851.0
     },
     {
-      "id": 246,
+      "id": 245,
       "categoria_pdf": "SAMSUNG",
       "clave_categoria": "SA...",
       "codigo": "8806099433291",
@@ -2962,19 +2950,7 @@
       "precio_publico": 21851.0
     },
     {
-      "id": 247,
-      "categoria_pdf": "TABLETS",
-      "clave_categoria": "TA...",
-      "codigo": "6932554434892",
-      "nombre": "XIAOMI REDMI PAD 2 4 GB 256 GB GRIS NACIONAL",
-      "cantidad": "1",
-      "existencia_minima": 1,
-      "disponible": true,
-      "precio_lista_m": 3579.0,
-      "precio_publico": 4999.0
-    },
-    {
-      "id": 248,
+      "id": 246,
       "categoria_pdf": "TABLETS",
       "clave_categoria": "TA...",
       "codigo": "6932554434823",
@@ -2986,7 +2962,7 @@
       "precio_publico": 4999.0
     },
     {
-      "id": 249,
+      "id": 247,
       "categoria_pdf": "TECHVIEW",
       "clave_categoria": "TE...",
       "codigo": "860014222399",
@@ -2998,7 +2974,7 @@
       "precio_publico": 3999.0
     },
     {
-      "id": 250,
+      "id": 248,
       "categoria_pdf": "TECHVIEW",
       "clave_categoria": "TE...",
       "codigo": "860015600509",
@@ -3010,7 +2986,7 @@
       "precio_publico": 3999.0
     },
     {
-      "id": 251,
+      "id": 249,
       "categoria_pdf": "TECHVIEW",
       "clave_categoria": "TE...",
       "codigo": "860014222382",
@@ -3022,7 +2998,7 @@
       "precio_publico": 3999.0
     },
     {
-      "id": 252,
+      "id": 250,
       "categoria_pdf": "TECHVIEW",
       "clave_categoria": "TE...",
       "codigo": "860014222375",
@@ -3034,7 +3010,7 @@
       "precio_publico": 3999.0
     },
     {
-      "id": 253,
+      "id": 251,
       "categoria_pdf": "UNONU",
       "clave_categoria": "U...",
       "codigo": "810039953426",
@@ -3046,7 +3022,7 @@
       "precio_publico": 505.0
     },
     {
-      "id": 254,
+      "id": 252,
       "categoria_pdf": "UNONU",
       "clave_categoria": "U...",
       "codigo": "810039953457",
@@ -3055,10 +3031,10 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 349.0,
-      "precio_publico": 505.0
+      "precio_publico": 556.0
     },
     {
-      "id": 255,
+      "id": 253,
       "categoria_pdf": "UNONU",
       "clave_categoria": "U...",
       "codigo": "810039953440",
@@ -3067,10 +3043,10 @@
       "existencia_minima": 1,
       "disponible": true,
       "precio_lista_m": 349.0,
-      "precio_publico": 505.0
+      "precio_publico": 556.0
     },
     {
-      "id": 256,
+      "id": 254,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554444853",
@@ -3079,10 +3055,10 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 2799.0,
-      "precio_publico": 3126.0
+      "precio_publico": 4679.0
     },
     {
-      "id": 257,
+      "id": 255,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554455903",
@@ -3091,10 +3067,10 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 2799.0,
-      "precio_publico": 3126.0
+      "precio_publico": 4679.0
     },
     {
-      "id": 258,
+      "id": 256,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6939093017234",
@@ -3106,7 +3082,7 @@
       "precio_publico": 5208.0
     },
     {
-      "id": 259,
+      "id": 257,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6939093020111",
@@ -3118,7 +3094,7 @@
       "precio_publico": 5208.0
     },
     {
-      "id": 260,
+      "id": 258,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6939093017326",
@@ -3130,7 +3106,7 @@
       "precio_publico": 5208.0
     },
     {
-      "id": 261,
+      "id": 259,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6939093019849",
@@ -3142,7 +3118,7 @@
       "precio_publico": 5208.0
     },
     {
-      "id": 262,
+      "id": 260,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6939093057896",
@@ -3154,7 +3130,7 @@
       "precio_publico": 5831.0
     },
     {
-      "id": 263,
+      "id": 261,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6939093017524",
@@ -3166,7 +3142,7 @@
       "precio_publico": 5831.0
     },
     {
-      "id": 264,
+      "id": 262,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6939093017159",
@@ -3178,7 +3154,7 @@
       "precio_publico": 5831.0
     },
     {
-      "id": 265,
+      "id": 263,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6939093017616",
@@ -3190,7 +3166,7 @@
       "precio_publico": 6248.0
     },
     {
-      "id": 266,
+      "id": 264,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6939093019924",
@@ -3202,7 +3178,7 @@
       "precio_publico": 6248.0
     },
     {
-      "id": 267,
+      "id": 265,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6939093017487",
@@ -3214,7 +3190,7 @@
       "precio_publico": 6248.0
     },
     {
-      "id": 268,
+      "id": 266,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554493387",
@@ -3223,10 +3199,10 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 2679.0,
-      "precio_publico": 3433.0
+      "precio_publico": 4120.0
     },
     {
-      "id": 269,
+      "id": 267,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554493455",
@@ -3235,10 +3211,10 @@
       "existencia_minima": 100,
       "disponible": true,
       "precio_lista_m": 2679.0,
-      "precio_publico": 3433.0
+      "precio_publico": 4120.0
     },
     {
-      "id": 270,
+      "id": 268,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554493431",
@@ -3247,10 +3223,10 @@
       "existencia_minima": 10,
       "disponible": true,
       "precio_lista_m": 2279.0,
-      "precio_publico": 3212.0
+      "precio_publico": 3854.0
     },
     {
-      "id": 271,
+      "id": 269,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6941812780718",
@@ -3262,7 +3238,7 @@
       "precio_publico": 10770.0
     },
     {
-      "id": 272,
+      "id": 270,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554482442",
@@ -3274,7 +3250,7 @@
       "precio_publico": 5798.0
     },
     {
-      "id": 273,
+      "id": 271,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554476045",
@@ -3286,7 +3262,7 @@
       "precio_publico": 5798.0
     },
     {
-      "id": 274,
+      "id": 272,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554482992",
@@ -3298,7 +3274,7 @@
       "precio_publico": 5798.0
     },
     {
-      "id": 275,
+      "id": 273,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554483340",
@@ -3310,7 +3286,7 @@
       "precio_publico": 6250.0
     },
     {
-      "id": 276,
+      "id": 274,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554476076",
@@ -3322,7 +3298,7 @@
       "precio_publico": 6250.0
     },
     {
-      "id": 277,
+      "id": 275,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554482374",
@@ -3334,7 +3310,7 @@
       "precio_publico": 6250.0
     },
     {
-      "id": 278,
+      "id": 276,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554405427",
@@ -3346,7 +3322,7 @@
       "precio_publico": 7591.0
     },
     {
-      "id": 279,
+      "id": 277,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554405397",
@@ -3358,7 +3334,7 @@
       "precio_publico": 7591.0
     },
     {
-      "id": 280,
+      "id": 278,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554405441",
@@ -3370,7 +3346,7 @@
       "precio_publico": 7591.0
     },
     {
-      "id": 281,
+      "id": 279,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554498498",
@@ -3382,7 +3358,7 @@
       "precio_publico": 10490.0
     },
     {
-      "id": 282,
+      "id": 280,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554498504",
@@ -3394,7 +3370,7 @@
       "precio_publico": 10490.0
     },
     {
-      "id": 283,
+      "id": 281,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554498481",
@@ -3406,7 +3382,7 @@
       "precio_publico": 10490.0
     },
     {
-      "id": 284,
+      "id": 282,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554485245",
@@ -3418,7 +3394,7 @@
       "precio_publico": 10419.0
     },
     {
-      "id": 285,
+      "id": 283,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554485153",
@@ -3430,7 +3406,7 @@
       "precio_publico": 10419.0
     },
     {
-      "id": 286,
+      "id": 284,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554478445",
@@ -3442,7 +3418,7 @@
       "precio_publico": 10419.0
     },
     {
-      "id": 287,
+      "id": 285,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554480455",
@@ -3454,7 +3430,7 @@
       "precio_publico": 8327.0
     },
     {
-      "id": 288,
+      "id": 286,
       "categoria_pdf": "XIAOMI",
       "clave_categoria": "XIAOMI",
       "codigo": "6932554469764",
@@ -3466,7 +3442,7 @@
       "precio_publico": 8327.0
     },
     {
-      "id": 289,
+      "id": 287,
       "categoria_pdf": "ZTE",
       "clave_categoria": "ZTE",
       "codigo": "7506227339075",
@@ -3478,7 +3454,7 @@
       "precio_publico": 6472.0
     },
     {
-      "id": 290,
+      "id": 288,
       "categoria_pdf": "ZTE",
       "clave_categoria": "ZTE",
       "codigo": "7506227337354",
