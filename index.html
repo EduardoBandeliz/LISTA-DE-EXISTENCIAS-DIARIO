@@ -365,6 +365,7 @@ const IS_PAYJOY = urlParams.has('payjoy') || urlParams.has('payphone') || (urlPa
 const IS_ECOMMERCE = urlParams.has('ecommerce') || urlParams.has('ecomerce') || (urlParams.get('lista') || '').toLowerCase() === 'ecommerce';
 const IS_SHOPIFY = urlParams.has('shopify') || (urlParams.get('lista') || '').toLowerCase() === 'shopify';
 const ONLY_CELLPHONES = urlParams.has('celulares') || urlParams.has('CELULARES');
+const SHOW_DUAL_PRICES = ONLY_CELLPHONES || IS_LISTA_G;
 const INITIAL_QUERY = urlParams.get('q') || '';
 const PRICE_DISCOUNT = IS_PL ? 0 : (IS_DSE ? 30 : Math.max(0, Number(urlParams.get('descuento') || 0)));
 const CELLPHONE_BRANDS = new Set(['Apple','Samsung','Motorola','Xiaomi','BLU','Infinix','Tecno','Realme','Honor','Itel','Cubot','Google','Naomi','Qtouch','Blackview','Techview','Logic']);
@@ -395,7 +396,7 @@ function priceMarkup(product, price, detail = false){
     return '<div class="price-inquiry">¿Te gustaría recibir mayor información acerca del precio?<span class="price-inquiry-hand" aria-hidden="true">👇</span></div>';
   }
   const retail = publicPrice(product);
-  if(!ONLY_CELLPHONES || retail === null){
+  if(!SHOW_DUAL_PRICES || retail === null){
     return detail
       ? `<div class="detail-price">${fmtPrice(price)}</div>`
       : `<div class="card-price">${fmtPrice(price)}</div>`;
@@ -410,7 +411,7 @@ function priceMarkup(product, price, detail = false){
 
 function whatsappPriceText(product, price){
   const retail = publicPrice(product);
-  if(ONLY_CELLPHONES && retail !== null){
+  if(SHOW_DUAL_PRICES && retail !== null){
     return `Precio mayoreo: ${fmtPrice(price)} - Precio público: ${fmtPrice(retail)}`;
   }
   return fmtPrice(price);
